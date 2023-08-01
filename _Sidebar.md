@@ -1,4 +1,8 @@
 # Home
-- [About](about)
+- [About](home)
 ---
-[Creating accessories]()
+# Creating accessories
+- [Creating your first accessory]()
+## Functionality
+- [Basic functionality](err404)
+- [Advanced functionality](err404)
