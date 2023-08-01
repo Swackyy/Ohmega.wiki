@@ -1,3 +1,4 @@
-[Home](home)
+# Home
+- [About](home)
 ---
 [Creating accessories]()
