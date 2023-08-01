@@ -3,7 +3,7 @@
 
 
 # Creating accessories
-- [Creating your first accessory](Creating-Accessories)
+-- [Creating your first accessory](Creating-Accessories)
 
 ## Functionality
 - [Basic functionality](Page-not-found)
