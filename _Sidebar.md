@@ -1,4 +1,4 @@
 # Home
-- [About](wiki#about)
+- [About](about)
 ---
 [Creating accessories]()
