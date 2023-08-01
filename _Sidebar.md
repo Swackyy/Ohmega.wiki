@@ -6,5 +6,5 @@
 - [Creating your first accessory]()
 
 ## Functionality
-- [Basic functionality](err404)
-- [Advanced functionality](err404)
+- [Basic functionality](Page-not-found)
+- [Advanced functionality](Page-not-found)
