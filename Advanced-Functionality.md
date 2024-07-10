@@ -45,4 +45,24 @@ public boolean isFoil(@NotNull ItemStack stack) {
 
 # Attribute Modifiers
 
-Default attribute modifiers can be applied either when the accessory is equipped, or only when it is active ([see active state section above](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#active-state))
+Default attribute modifiers can be applied either when the accessory is equipped, or only when it is active ([see Active state section above](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#active-state))
+
+To do this, override the `addDefaultAttributeModifiers` function, which supplies you with a `ModifierBuilder` (custom class) to easily do this.
+
++ You can use the `ModifierBuilder#addModifier` function to add an effect when the accessory is equipped
++ You can use the `ModifierBuilder#addModifierActiveOnly` function to add an effect only when the accessory is active
+
+An example of this can be seen below:
+
+((From the example [Angel Ring accessory item (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
+```java
+// Adds modifiers to be applied when the accessory is equipped
+@Override
+public void addDefaultAttributeModifiers(ModifierBuilder builder) {
+    // This modifier is only applied when the accessory is active
+    builder.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(ResourceLocation.fromNamespaceAndPath(Ohmega.MODID, "angel_ring.effect.strength"), 1, AttributeModifier.Operation.ADD_MULTIPLIED_BASE));
+
+    // This modifier is always applied
+    builder.addModifierActiveOnly(Attributes.MAX_HEALTH, new AttributeModifier(ResourceLocation.fromNamespaceAndPath(Ohmega.MODID, "angel_ring.effect.health_boost"), 0.2, AttributeModifier.Operation.ADD_MULTIPLIED_BASE));
+}
+```
