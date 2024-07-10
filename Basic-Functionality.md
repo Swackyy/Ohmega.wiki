@@ -25,7 +25,8 @@ Each of these can be overridden produce a variety of useful accessories
 This utility class can be used to achieve more complicated functionality in an easy way.
 
 One such example use of this class could be the simplification of the "right click to equip" functionality, similar to armour items in vanilla Minecraft:
-From the example [Angel Ring accessory item  (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java)
+
+(From the example [Angel Ring accessory item  (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 ```java
 // This is different to the method above (omitted), this is the vanilla method that causes the right-clicking behaviour
 @Override
