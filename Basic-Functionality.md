@@ -14,7 +14,7 @@ Simple, working accessories can be created through the use of overriding various
 + `checkCompatibility(IAccessory)` -> denotes if an accessory (this) is compatible with another (parameter), if false, the accessory will not be equipped
 + `onUse(Player, ItemStack)` -> Called when a key-bind is pressed corresponding to the slot that the accessory is in, only works with `Utility` and `Special` type items
 + `autoSync(Player)` -> If true, the client will be synced with the server every tick
-+ `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [Add section](Add link) for more information
++ `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [this section](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#attribute-modifiers) for more information
 
 Each of these can be overridden produce a variety of useful accessories
 
