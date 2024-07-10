@@ -7,4 +7,4 @@
 
 ## Functionality
 - [Basic functionality](Basic-Functionality)
-- [Advanced functionality](Page-not-found)
+- [Advanced functionality](Advanced-Functionality)
