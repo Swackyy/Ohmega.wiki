@@ -12,7 +12,7 @@ Simple, working accessories can be created through the use of overriding various
 + `canUnequip(Player,  ItemStack)` -> Called when unequipping the accessory, if false, the accessory will not be unequipped
 + `update(Player, ItemStack)` never internally called, yet intended to be a universal way to "update" other accessories
 + `checkCompatibility(IAccessory)` -> denotes if an accessory (this) is compatible with another (parameter), if false, the accessory will not be equipped
-+ `onUse(Player, ItemStack)` -> Called when a keybind is pressed corresponding to the slot that the accessory is in, only works with `Utility` and `Special` type items
++ `onUse(Player, ItemStack)` -> Called when a key-bind is pressed corresponding to the slot that the accessory is in, only works with `Utility` and `Special` type items
 + `autoSync(Player)` -> If true, the client will be synced with the server every tick
 + `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [Add section](Add link) for more information
 
