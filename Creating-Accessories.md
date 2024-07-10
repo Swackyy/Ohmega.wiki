@@ -1,4 +1,4 @@
-# Adding an accessory
+# Registering an accessory
 
 For this, you will need a `DeferredRegister` for your items to be placed into and registered with.
 
