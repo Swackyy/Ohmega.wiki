@@ -45,4 +45,4 @@ public boolean isFoil(@NotNull ItemStack stack) {
 
 # Attribute Modifiers
 
-Default attribute modifiers can be applied either when the accessory is equipped, or only when it is active ([see active state section above](((From the example [Angel Ring accessory item (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))))
+Default attribute modifiers can be applied either when the accessory is equipped, or only when it is active ([see active state section above](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#active-state)
