@@ -29,7 +29,7 @@ This utility class can be used to achieve more complicated functionality in an e
 One such example use of this class could be the simplification of the "right click to equip" functionality, similar to armour items in vanilla Minecraft:
 From the example [Angel Ring accessory item  (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/api/AngelRing.java)
 ```java
-// This is different to the method above, this is the vanilla method that causes the right-clicking behaviour
+// This is different to the method above (omitted), this is the vanilla method that causes the right-clicking behaviour
 @Override
 public @NotNull InteractionResultHolder<ItemStack> use(@NotNull Level level, @NotNull Player player, @NotNull InteractionHand hand) {
     return AccessoryHelper.tryEquip(player, hand);
