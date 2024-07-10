@@ -42,3 +42,7 @@ public boolean isFoil(@NotNull ItemStack stack) {
     return AccessoryHelper.isActive(stack);
 }
 ```
+
+# Attribute Modifiers
+
+Default attribute modifiers can be applied either when the accessory is equipped, or only when it is active (see active state section above)
