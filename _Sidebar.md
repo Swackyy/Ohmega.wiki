@@ -6,5 +6,5 @@
 - [Creating your first accessory](Creating-Accessories)
 
 ## Functionality
-- [Basic functionality](Page-not-found)
+- [Basic functionality](Basic-Functionality)
 - [Advanced functionality](Page-not-found)
