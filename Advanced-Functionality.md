@@ -45,4 +45,4 @@ public boolean isFoil(@NotNull ItemStack stack) {
 
 # Attribute Modifiers
 
-Default attribute modifiers can be applied either when the accessory is equipped, or only when it is active ([see active state section above](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#active-state)
+Default attribute modifiers can be applied either when the accessory is equipped, or only when it is active ([see active state section above](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#active-state))
