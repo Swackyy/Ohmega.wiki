@@ -24,3 +24,21 @@ public void onUnequip(Player player, ItemStack stack) {
     AccessoryHelper.deactivate(player, stack);
 }
 ```
+
+If you desire to immediately activate the accessory when it is equipped, you can also do so by overriding the `onEquip` function and calling the `AccessoryHelper.activate` function.
+
+## Usages of the active state
+
+You can also change the behaviour of your accessory in any way needed depending on if it is active or not (of course if you couldn't, it'd be pointless), using the `AccessoryHelper.isActive` function
+
+One common use for this is to apply the enchantment glint onto the item when equipped:
+
+((From the example [Angel Ring accessory item (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
+```java
+// Makes the accessory have the enchanted glint when equipped
+// No super as it may be confusing if active when enchanted, also it is not intended to have any enchantments.
+@Override
+public boolean isFoil(@NotNull ItemStack stack) {
+    return AccessoryHelper.isActive(stack);
+}
+```
