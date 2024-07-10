@@ -14,7 +14,7 @@ This is the way to register a normal item, however to make it an accessory, the 
 
 ## Your accessory's class
 
-To make an accessory item class, simply create a normal class, extending from `Item` and fill in the constructor fields as you wish. After this, you will need to implement from the IAccessory interface. This will require the overriding of one method: `getType()` which requires a return value of an `AccessoryType`, this type will be your choice but usually depends on how powerful the item will be. There are three "normal" slots, two "utility" and one "special". Normal is intended for stat boosts or effects, utility is meant for additional functionality to the player such as allowing them to fly and special is meant to be the most powerful, hence why there is only one slot dedicated for it.
+To make an accessory item class, simply create a normal class, extending from `Item` and fill in the constructor fields as you wish. After this, you will need to implement from the `IAccessory` interface. This will require the overriding of one method: `getType()` which requires a return value of an `AccessoryType`, this type will be your choice but usually depends on how powerful the item will be. There are three "normal" slots, two "utility" and one "special". Normal is intended for stat boosts or effects, utility is meant for additional functionality to the player such as allowing them to fly and special is meant to be the most powerful, hence why there is only one slot dedicated for it.
 
 These, however are all guidelines. Do with the mod as you please, really.
 
