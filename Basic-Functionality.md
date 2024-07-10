@@ -2,6 +2,8 @@
 
 Simple, working accessories can be created through the use of overriding various methods from the `IAccessory` interface.
 
+## Method List
+
 **Here are those methods, with descriptions:**
 + `tick(Player, ItemStack)` -> Called every tick when the accessory is equipped
 + `onEquip(Player, ItemStack)` -> Called upon equipping the accessory
@@ -15,3 +17,5 @@ Simple, working accessories can be created through the use of overriding various
 +  `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [Add section](Add link) for more information
 
 Each of these can be overridden produce a variety of useful accessories
+
+## `AccessoryHelper` utility class
