@@ -14,9 +14,9 @@ Simple, working accessories can be created through the use of overriding various
 + `canUnequip(Player,  ItemStack)` -> Called when unequipping the accessory, if false, the accessory will not be unequipped
 + `update(Player, ItemStack)` never internally called, yet intended to be a universal way to "update" other accessories
 + `checkCompatibility(IAccessory)` -> denotes if an accessory (this) is compatible with another (parameter), if false, the accessory will not be equipped
-+ `onUse(Player, ItemStack)` -> Called when the accessory is right clicked like an armour piece, can achieve the same functionality, too
++ `onUse(Player, ItemStack)` -> Called when a keybind is pressed corresponding to the slot that the accessory is in, only works with `Utility` and `Special` type items
 + `autoSync(Player)` -> If true, the client will be synced with the server every tick
-+  `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [Add section](Add link) for more information
++ `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [Add section](Add link) for more information
 
 Each of these can be overridden produce a variety of useful accessories
 
@@ -24,4 +24,16 @@ Each of these can be overridden produce a variety of useful accessories
 
 [Here is a link to the 1.21 `AccessoryHelper` source code, containing useful JavaDocs](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/api/AccessoryHelper.java)
 
-This utility class can be used to 
+This utility class can be used to achieve more complicated functionality in an easy way.
+
+One such example use of this class could be the simplification of the "right click to equip" functionality, similar to armour items in vanilla Minecraft:
+From the example [Angel Ring accessory item  (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/api/AngelRing.java)
+```java
+// This is different to the method above, this is the vanilla method that causes the right-clicking behaviour
+@Override
+public @NotNull InteractionResultHolder<ItemStack> use(@NotNull Level level, @NotNull Player player, @NotNull InteractionHand hand) {
+    return AccessoryHelper.tryEquip(player, hand);
+}
+```
+
+As shown, the utility class handles most of the work for you.
