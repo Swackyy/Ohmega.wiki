@@ -37,3 +37,5 @@ public @NotNull InteractionResultHolder<ItemStack> use(@NotNull Level level, @No
 ```
 
 As shown, the utility class handles most of the work for you.
+
+Additional functionality such as an "active state" can also be achieved using this, however it is not covered here, instead, [view this](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality)
