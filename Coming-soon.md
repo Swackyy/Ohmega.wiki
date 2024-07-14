@@ -1,5 +1,3 @@
-# Coming soon
-
 In the next update (1.2.0), a highly configurable config system is planned (but not confirmed), allowing you to:
 + Choose how many of each type of accessory slot the player has
 + Change the location of the accessory inventory, allowing it to be on the left or right side
