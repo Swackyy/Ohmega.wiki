@@ -1,5 +1,5 @@
 # Home
-- [About](home)
+- [About](Home)
 - [Coming soon](Coming-Soon)
 
 
