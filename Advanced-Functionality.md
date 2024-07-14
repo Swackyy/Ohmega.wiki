@@ -69,6 +69,15 @@ public void addDefaultAttributeModifiers(ModifierBuilder builder) {
 
 # Events
 
-As of the v1.1.0 update, 7 events can be used to further manipulate the behaviour of accessories, even those from another mod. A simple understanding of the Forge Event system is useful when using these.
+As of the v1.1.0 update, 7 events can be used to further manipulate the behaviour of accessories, eventhose from another mod. A simple understanding of the Forge Event system is useful when using these.
 
-The event types are listed below:
+**The event types are listed below, with descriptions:**
++ `AccessoryAttributeModifiersEvent` -> Allows you to add or remove attribute modifiers, [covered here](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#attribute-modifiers), to/from accessories
++ `AccessoryCanEquipEvent` -> Allows you to decide if an accessory can be equipped
++ `AccessoryCanUnequipEvent` -> Allows you to decide if an accessory can be unequipped
++ `AccessoryEquipEvent` -> Add extra code here to run when an accessory is equipped
++ `AccessoryTickEvent` **(Has `PRE` and `POST` phase)** ->  Called once per tick (1/20th of a second) per accessory that is equipped
++ `AccessoryUnequipEvent` -> Add extra code here to run when an accessory is unequipped
++ `AccessoryUseEvent` -> Called when the key-bind corresponding to an accessory is pressed
+
+You can see all of these events and JavaDocs above some of their classes [in this directory (1.21 branch)](https://github.com/Swackyy/Ohmega/tree/forge-1.18-1.18.1-(main)/src/main/java/com/swacky/ohmega/api/events)
