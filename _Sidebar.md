@@ -1,5 +1,6 @@
 # Home
 - [About](home)
+- [Coming soon](Coming-Soon)
 
 
 # Creating accessories
