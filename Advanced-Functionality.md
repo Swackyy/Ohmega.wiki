@@ -66,3 +66,9 @@ public void addDefaultAttributeModifiers(ModifierBuilder builder) {
     builder.addModifierActiveOnly(Attributes.MAX_HEALTH, new AttributeModifier(ResourceLocation.fromNamespaceAndPath(Ohmega.MODID, "angel_ring.effect.health_boost"), 0.2, AttributeModifier.Operation.ADD_MULTIPLIED_BASE));
 }
 ```
+
+# Events
+
+As of the v1.1.0 update, 7 events can be used to further manipulate the behaviour of accessories, even those from another mod. A simple understanding of the Forge Event system is useful when using these.
+
+The event types are listed below:
