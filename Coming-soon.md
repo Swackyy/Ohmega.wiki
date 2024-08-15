@@ -1,8 +1,4 @@
-In the next update (1.2.0), a highly configurable config system is planned (but not confirmed), allowing you to:
-+ Choose how many of each type of accessory slot the player has
-+ Change the location of the accessory inventory, allowing it to be on the left or right side
-+ Decide whether the example Angel Ring accessory will be enabled
-+ Fix a bug to do with the JEI overlay in the inventory menu
+In the next update (1.2.0), you will be able to make other items accessories, such as vanilla items or even other mods' items.
 
 ---
 
