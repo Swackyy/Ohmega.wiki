@@ -72,7 +72,7 @@ public void addDefaultAttributeModifiers(ModifierBuilder builder) {
 As of the v1.1.0 update, 7 events can be used to further manipulate the behaviour of accessories, eventhose from another mod. A simple understanding of the Forge Event system is useful when using these.
 
 **The event types are listed below, with descriptions:**
-+ `BindAccessoriesEvent` -> Allows you to bind vanilla or other mods' items to an `IAccessory`, making it equippable in the accessory slots. [Here is an example](https://github.com/Swackyy/ElytraAccessory/blob/main/src/main/java/com/swacky/elytraaccessory/event/CommonModEvents.java)
++ `BindAccessoriesEvent` (1.2.0+) -> Allows you to bind vanilla or other mods' items to an `IAccessory`, making it equippable in the accessory slots. [Here is an example](https://github.com/Swackyy/ElytraAccessory/blob/main/src/main/java/com/swacky/elytraaccessory/event/CommonModEvents.java)
 + `AccessoryAttributeModifiersEvent` -> Allows you to add or remove attribute modifiers, [covered here](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#attribute-modifiers), to/from accessories
 + `AccessoryCanEquipEvent` -> Allows you to decide if an accessory can be equipped
 + `AccessoryCanUnequipEvent` -> Allows you to decide if an accessory can be unequipped
