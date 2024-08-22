@@ -1,4 +1,4 @@
-In the next update (1.2.0), you will be able to make other items accessories, such as vanilla items or even other mods' items.
+In the next update (1.3.0), a highly configurable config system will be added.
 
 ---
 
