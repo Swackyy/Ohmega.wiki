@@ -1,4 +1,6 @@
-In the next update (1.3.0), a highly configurable config system will be added.
+In the next update (1.3.0):
+- A highly configurable config system will be added.
+- Slight visual bugs will be fixed
 
 ---
 
