@@ -18,7 +18,7 @@ To make an accessory item class, simply create a normal class, extending from `I
 
 As of Ohmega 1.3.0, Accessory Types are now data driven, allowing DataPacks to create their own types or change the types of other accessories.
 
-There are 3 built-in Accessory Types under the Ohmega Mod ID, being "ohmega:normal" (the default), "ohmega:utility" and "ohmega:special". You can assign an Accessory Type to any accessory using the vanilla tag system, so under a data folder, create this file structure (for mods):
+There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:normal"` (the default), `"ohmega:utility"` and `"ohmega:special"`. You can assign one or multiple Accessory Types to any accessory using the vanilla tag system, so under a data folder, create this file structure (for mods):
 ```
 .
 └── data/
@@ -38,7 +38,6 @@ And in the Tag file of your choosing, add in your accessory items (an example us
   ]
 }
 ```
-***These, however are all guidelines. Do with the mod as you please, really.***
 
 ---
 
