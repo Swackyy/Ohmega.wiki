@@ -3,7 +3,7 @@
 For this, you will need a `DeferredRegister` for your items to be placed into and registered with.
 
 Create a new line for your item's registry object. A `ModItems` class would most likely look something like this:
-```
+```java
 public class ModItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, Ohmega.MODID); // <- switch for your mod ID
 
@@ -14,11 +14,31 @@ This is the way to register a normal item, however to make it an accessory, the 
 
 ## Your accessory's class
 
-To make an accessory item class, simply create a normal class, extending from `Item` and fill in the constructor fields as you wish. After this, you will need to implement from the `IAccessory` interface. This will require the overriding of one method: `getType()` which requires a return value of an `AccessoryType`, this type will be your choice but usually depends on how powerful the item will be. There are three "normal" slots, two "utility" and one "special". Normal is intended for stat boosts or effects, utility is meant for additional functionality to the player such as allowing them to fly and special is meant to be the most powerful, hence why there is only one slot dedicated for it.
+To make an accessory item class, simply create a normal class, extending from `Item` and fill in the constructor fields as you wish. After this, you will need to implement from the `IAccessory` interface.
 
-These, however are all guidelines. Do with the mod as you please, really.
+As of Ohmega 1.3.0, Accessory Types are now data driven, allowing DataPacks to create their own types or change the types of other accessories.
 
-The accessory type defines which slot(s) an accessory can be placed in. Both utility slots and the single special slot can be key-bind activated, but we'll get to that later
+There are 3 built-in Accessory Types under the Ohmega Mod ID, being "ohmega:normal" (the default), "ohmega:utility" and "ohmega:special". You can assign an Accessory Type to any accessory using the vanilla tag system, so under a data folder, create this file structure (for mods):
+```
+.
+└── data/
+    └── ohmega/   --- This can be another Mod ID, just make sure it matches the one that creates your desired accessory types.
+        └── tags/
+            └── item/
+                ├── normal.json
+                ├── utility.json
+                └── special.json
+```
+And in the Tag file of your choosing, add in your accessory items (an example used by Ohmega for the example Angel Ring item, making it of the "utility" type):
+```json
+{
+  "replace": false,
+  "values": [
+    "ohmega:angel_ring"
+  ]
+}
+```
+***These, however are all guidelines. Do with the mod as you please, really.***
 
 ---
 
