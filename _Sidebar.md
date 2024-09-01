@@ -9,3 +9,4 @@
 ## Functionality
 - [Basic functionality](Basic-Functionality)
 - [Advanced functionality](Advanced-Functionality)
+- [Custom accessory types](Custom-Accessory-Types)
