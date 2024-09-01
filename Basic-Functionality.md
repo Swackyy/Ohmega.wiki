@@ -26,7 +26,7 @@ This utility class can be used to achieve more complicated functionality in an e
 
 One such example use of this class could be the simplification of the "right click to equip" functionality, similar to armour items in vanilla Minecraft:
 
-**PLEASE NOTE THAT THIS IS NO LONGER NEEDED FOR OHMEGA VERSION 1.3.0+ AS IT IS AUTOMATICALLY HANDLED**
+**PLEASE NOTE THAT THIS IS NO LONGER NEEDED AS OF OHMEGA VERSION 1.3.0+ AS IT IS AUTOMATICALLY HANDLED**
 
 (From the example Angel Ring accessory item (1.21, Ohmega 1.2.2 source))
 ```java
