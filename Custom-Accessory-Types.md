@@ -13,6 +13,7 @@ Inside of the file, follow this Json structure:
     "emptySlotTexture": "item/myEmptySlotFile",
     "color": 16777215
   }
+}
 ```
 "emptySlotTexture" is a texture displayed when the slot is empty. Do not add .png on the end of it
 
