@@ -15,6 +15,7 @@ Simple, working accessories can be created through the use of overriding various
 + `onUse(Player, ItemStack)` -> Called when a key-bind is pressed corresponding to the slot that the accessory is in, only works with `Utility` and `Special` type items
 + `autoSync(Player)` -> If true, the client will be synced with the server every tick
 + `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [this section](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#attribute-modifiers) for more information
++ `getEquipSound` (1.19.4+) -> Serves as a replacement to the pre 1.19.3 vanilla `getEquipSound()`, plays a sound when equipped via right clicking it as a held item
 
 Each of these can be overridden produce a variety of useful accessories
 
