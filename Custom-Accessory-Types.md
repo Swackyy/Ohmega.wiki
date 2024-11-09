@@ -1,3 +1,5 @@
+# Basic
+
 You can create custom accessory types with any Mod or Data Pack, simply by following this file structure:
 ```
 .
@@ -10,11 +12,37 @@ Inside of the file, follow this Json structure:
 ```json
 {
   "myAccessoryType": {
-    "emptySlotTexture": "item/myEmptySlotFile",
-    "color": 16777215
+    "emptySlotTexture": "item/myEmptySlotFile"
   }
 }
 ```
-"emptySlotTexture" is a texture displayed when the slot is empty. Do not add .png on the end of it
 
 With that, the API is now aware of your custom Accessory Type, and you can edit the server config to add a slot of this type
+
+# Advanced (all recognised data fields)
+
+### Empty Slot Texture (`"emptySlotTexture"`)
+
+A string in the form of a resource location that will use a mod ID provided (e.g. `"exId:item/mySlotIcon"`) but will default to your mod ID if there is not one provided (e.g. `"exId"` as the mod ID will cause `"item/mySlotIcon"` to parse to `"exId:item/mySlotIcon"`)
+
+>Type: String
+
+>Default: "ohmega:item/accessory_slot_normal"
+
+### Color (`"color"`)
+
+The color of text that will be displayed when hovering over an empty slot of this type
+
+>Type: Integer
+
+>Default: 16777215 (decimal) 0xffffff (hex)
+
+### Priority Index (`"priority"`)
+
+If an accessory has multiple accessory type tags, the one with the lowest priority index will win, and that one will be used.
+
+E.g. If accessory type `"type1"` has priority index of 10 and `"type2"` has priority index of 3, accessories with both of these types will only use `type2`
+
+>Type: Positive Integer
+
+>Default: 0
