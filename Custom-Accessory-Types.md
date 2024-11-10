@@ -51,7 +51,7 @@ E.g. If accessory type `"type1"` has priority index of 10 and `"type2"` has prio
 
 ### Display Hover Text (`"displayHoverText"`)
 
-If true, will display the translation for the accessory type when hovering over a matching accessory slot, else, no text will be shown
+If true, will display the translation for the accessory type when hovering over a matching accessory slot and accessory tooltips displaying the type as this one will be shown, else, no text will be shown
 
 >Type: Boolean
 
