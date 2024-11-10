@@ -41,8 +41,18 @@ The color of text that will be displayed when hovering over an empty slot of thi
 
 If an accessory has multiple accessory type tags, the one with the lowest priority index will win, and that one will be used.
 
+Accessory Types can also be directly overridden using the `
+
 E.g. If accessory type `"type1"` has priority index of 10 and `"type2"` has priority index of 3, accessories with both of these types will only use `type2`
 
 >Type: Positive Integer
 
 >Default: 0
+
+### Display Hover Text (`"displayHoverText"`)
+
+If true, will display the translation for the accessory type when hovering over a matching accessory slot, else, no text will be shown
+
+>Type: Boolean
+
+>Default: true
