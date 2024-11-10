@@ -23,7 +23,7 @@ With that, the API is now aware of your custom Accessory Type, and you can edit 
 
 ### Empty Slot Texture (`"emptySlotTexture"`)
 
-A string in the form of a resource location that will use a mod ID provided (e.g. `"exId:item/mySlotIcon"`) but will default to your mod ID if there is not one provided (e.g. `"exId"` as the mod ID will cause `"item/mySlotIcon"` to parse to `"exId:item/mySlotIcon"`)
+A string in the form of a resource location that will use a data-pack namespace (mod Id) provided (e.g. `"exId:item/mySlotIcon"`) but will default to your namespace if there is not one provided (e.g. `"exId"` as the namespace will cause `"item/mySlotIcon"` to parse to `"exId:item/mySlotIcon"`)
 
 >Type: String
 
