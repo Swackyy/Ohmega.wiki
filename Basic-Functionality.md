@@ -1,6 +1,7 @@
 # Using the API
 Most of what you need can be achieved through the use of the `api` package in the mod, however you may need to access other directories at times.
 
+# Accessory Functionality
 Simple, working accessories can be created through the use of overriding various methods from the `IAccessory` interface.
 
 [Here is a link to the 1.21 `IAccessory` interface source code, containing useful JavaDocs](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/api/IAccessory.java)
