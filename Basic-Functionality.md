@@ -28,15 +28,4 @@ Each of these can be overridden produce a variety of useful accessories
 
 This utility class can be used to achieve more complicated functionality in an easy way.
 
-(From the example Angel Ring accessory item (1.21, Ohmega 1.2.2 source))
-```java
-// This is different to the method above (omitted), this is the vanilla method that causes the right-clicking behaviour
-@Override
-public @NotNull InteractionResultHolder<ItemStack> use(@NotNull Level level, @NotNull Player player, @NotNull InteractionHand hand) {
-    return AccessoryHelper.tryEquip(player, hand);
-}
-```
-
-As shown, the utility class handles most of the work for you.
-
-Additional functionality such as an "active state" can also be achieved using this, however [it is instead covered here, as an advanced topic](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality)
+Additional built-in functionality such as an "active state" can also be achieved using this, however [it is instead covered here, as an advanced topic](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality)
