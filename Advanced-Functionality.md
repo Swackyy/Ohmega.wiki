@@ -33,7 +33,7 @@ You can also change the behaviour of your accessory in any way needed depending 
 
 One common use for this is to apply the enchantment glint onto the item when equipped:
 
-(From the example [Angel Ring accessory item (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
+(From the example [Angel Ring accessory item (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 ```java
 // Makes the accessory have the enchanted glint when equipped
 // No super as it may be confusing if active when enchanted, also it is not intended to have any enchantments.
@@ -54,7 +54,7 @@ To do this, override the `addDefaultAttributeModifiers` function, which supplies
 
 An example of this can be seen below:
 
-(From the example [Angel Ring accessory item (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
+(From the example [Angel Ring accessory item (1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 ```java
 // Adds modifiers to be applied when the accessory is equipped
 @Override
