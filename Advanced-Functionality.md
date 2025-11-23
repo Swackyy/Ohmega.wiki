@@ -1,10 +1,10 @@
 # Active state
 
-Using the [`AccessoryHelper` (1.21)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/api/AccessoryHelper.java) class, we can allow an accessory to be "toggled" on and off by any means necessary, usually through the use of a key-bind.
+Using the [`AccessoryHelper` (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/api/AccessoryHelper.java) class, we can allow an accessory to be "toggled" on and off by any means necessary, usually through the use of a key-bind.
 
 To do this, we must first override the `onUse` function:
 
-(From the example [Angel Ring accessory item (1.21 source)](https://github.com/Swackyy/Ohmega/blob/forge-1.21/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
+(From the example [Angel Ring accessory item (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 
 ```java
 // Toggle the accessory being active when the keybind is pressed
@@ -54,7 +54,7 @@ To do this, override the `addDefaultAttributeModifiers` function, which supplies
 
 An example of this can be seen below:
 
-(From the example [Angel Ring accessory item (1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
+(From the example [Angel Ring accessory item (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 ```java
 // Adds modifiers to be applied when the accessory is equipped
 @Override
