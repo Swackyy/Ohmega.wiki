@@ -2,17 +2,16 @@
 
 You can create custom accessory types with any Mod or Data Pack, simply by following this file structure:
 ```
-.
-└── data/
-    └── yourModID/
-        └── ohmega/   --- This must be "ohmega"
-            └── accessory_types.json
+data/
+  └── yourModID/
+    └── ohmega/   --- This must be "ohmega", not your Mod ID
+      └── accessory_types.json
 ```
-Inside of the file, follow this Json structure:
+Inside of the file, follow this Json structure (Ohmega 1.4.2+ example, see below for details):
 ```json
 {
-  "myAccessoryType": {
-    "emptySlotTexture": "item/myEmptySlotFile"
+  "example": {
+    "emptySlotTexture": "accessory_slot_example"
   }
 }
 ```
@@ -23,11 +22,56 @@ With that, the API is now aware of your custom Accessory Type, and you can edit 
 
 ### Empty Slot Texture (`"emptySlotTexture"`)
 
-A string in the form of a resource location that will use a data-pack namespace (mod Id) provided (e.g. `"exId:item/mySlotIcon"`) but will default to your namespace if there is not one provided (e.g. `"exId"` as the namespace will cause `"item/mySlotIcon"` to parse to `"exId:item/mySlotIcon"`)
+A string in the form of a resource location that will use the data-pack namespace (mod Id) but will default to your namespace if there is not one provided
+
+Because of how Mojang's texture / sprites atlas works internally, the location of the texture will change depending on the Minecraft version.
+
+Before 1.21.4:
+```
+assets/
+  └── modId/
+    └── textures/
+      └── item/
+        └── accessory_slot_example.png
+```
+
+1.21.4+:
+```
+assets/
+  └── modId/
+    └── textures/
+      └── gui/
+        └── sprites/
+          └── container/
+            └── slot/
+              └── accessory_slot_example.png
+```
+
+Because of this change, Ohmega shifted the specification of this resource in the `accessory_types.json` file to be partially internally resolved. Now, only the end of the path is needed.
+
+Before Ohmega 1.4.2:
+```json
+{
+  "example": {
+    "emptySlotTexture": "item/accessory_slot_example"
+  }
+}
+```
+
+Ohmega 1.4.2+:
+```json
+{
+  "example": {
+    "emptySlotTexture": "accessory_slot_example"
+  }
+}
+```
+
+Although the file's location may need to change due to Minecraft code, the Json will stay the same in Ohmega 1.4.2+
 
 >Type: String
 
->Default: "ohmega:item/accessory_slot_normal"
+>Default "ohmega:container/slot/accessory_slot_normal" (1.4.2+)
 
 ### Color (`"color"`)
 
