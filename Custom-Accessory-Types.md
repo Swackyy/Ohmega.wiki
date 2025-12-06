@@ -73,7 +73,7 @@ Although the file's location may need to change due to Minecraft code, the Json 
 
 >Default "ohmega:container/slot/accessory_slot_normal" (1.4.2+)
 
-### Color (`"color"`)
+### Color (`"hoverTextColor"`)
 
 The color of text that will be displayed when hovering over an empty slot of this type
 
