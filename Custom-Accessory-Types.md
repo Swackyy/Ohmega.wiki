@@ -79,7 +79,7 @@ The color of text that will be displayed when hovering over an empty slot of thi
 
 >Type: Integer | String
 
-> [!INFO]
+> [!NOTE]
 > Hexadecimal values are supported with strings like "0xff0000" and "ff0000"
 
 >Default: 16777215 (decimal, integer) 0xffffff (hex, string)
