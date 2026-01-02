@@ -1,4 +1,4 @@
-# Registering an accessory
+# Registering an accessory (Forge, for other loaders see their docs)
 
 For this, you will need a `DeferredRegister` for your items to be placed into and registered with.
 
@@ -22,7 +22,7 @@ There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:nor
 ```
 .
 └── data/
-    └── ohmega/   --- This can be another Mod ID, just make sure it matches the one that creates your desired accessory types.
+    └── ohmega/   --- This can be another Mod ID, just make sure it matches the one that implements your desired accessory types.
         └── tags/
             └── item/
                 ├── normal.json
