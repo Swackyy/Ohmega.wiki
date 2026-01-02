@@ -1,6 +1,6 @@
-In the next update (1.3.0):
-- A highly configurable config system will be added.
-- Slight visual bugs will be fixed
+In the next major update (1.6.0):
+- Many commands will be added relating to accessories
+- Probably other stuff
 
 ---
 
