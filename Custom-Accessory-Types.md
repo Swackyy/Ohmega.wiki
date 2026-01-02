@@ -77,9 +77,12 @@ Although the file's location may need to change due to Minecraft code, the Json 
 
 The color of text that will be displayed when hovering over an empty slot of this type
 
->Type: Integer
+>Type: Integer | String
 
->Default: 16777215 (decimal) 0xffffff (hex)
+> [!INFO]
+> Hexadecimal values are supported with strings like "0xff0000" and "ff0000"
+
+>Default: 16777215 (decimal, integer) 0xffffff (hex, string)
 
 ### Priority Index (`"priority"`)
 
