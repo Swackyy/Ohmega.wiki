@@ -1,4 +1,7 @@
-# Registering an accessory (Forge, for other loaders see their docs)
+# Registering an accessory
+
+> [!NOTE]
+> This tutorial is for Forge, for other mod loaders, see their documentation.
 
 For this, you will need a `DeferredRegister` for your items to be placed into and registered with.
 
