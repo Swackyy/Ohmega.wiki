@@ -1,10 +1,10 @@
 # Active state
 
-Using the [`AccessoryHelper` (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/api/AccessoryHelper.java) class, we can allow an accessory to be "toggled" on and off by any means necessary, usually through the use of a key-bind.
+Using the [`AccessoryHelper` (v1.5 mc1.21.11 source)](https://github.com/Swackyy/Ohmega/blob/89af1cc05f911a74c5dfda7795b5d8a0b111ac67/loader/common/src/main/java/com/swacky/ohmega/api/AccessoryHelper.java) class, we can allow an accessory to be "toggled" on and off by any means necessary, usually through the use of a key-bind.
 
 To do this, we must first override the `onUse` function:
 
-(From the example [Angel Ring accessory item (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
+(From the example [Angel Ring accessory item (v1.5 mc1.21.11 source)](https://github.com/Swackyy/Ohmega/blob/89af1cc05f911a74c5dfda7795b5d8a0b111ac67/loader/common/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 
 ```java
 // Toggle the accessory being active when the keybind is pressed
@@ -25,7 +25,7 @@ public void onUnequip(Player player, ItemStack stack) {
 }
 ```
 
-If you desire to immediately activate the accessory when it is equipped, you can also do so by overriding the `onEquip` function and calling the `AccessoryHelper.activate` function.
+If you desire to immediately activate the accessory when it is equipped, you can also do so by overriding the `onEquip` function and calling the `AccessoryHelper.setActive` function.
 
 ## Usages of the active state
 
@@ -33,7 +33,6 @@ You can also change the behaviour of your accessory in any way needed depending 
 
 One common use for this is to apply the enchantment glint onto the item when equipped:
 
-(From the example [Angel Ring accessory item (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 ```java
 // Makes the accessory have the enchanted glint when equipped
 // No super as it may be confusing if active when enchanted, also it is not intended to have any enchantments.
@@ -54,7 +53,6 @@ To do this, override the `addDefaultAttributeModifiers` function, which supplies
 
 An example of this can be seen below:
 
-(From the example [Angel Ring accessory item (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/blob/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/common/item/AngelRing.java))
 ```java
 // Adds modifiers to be applied when the accessory is equipped
 @Override
@@ -69,7 +67,7 @@ public void addDefaultAttributeModifiers(ModifierBuilder builder) {
 
 # Events
 
-As of the v1.2.0 update, 8 events can be used to further manipulate the behaviour of accessories, even those from another mod. A simple understanding of the Forge Event system is required with these.
+As of the v1.2.0 update, 8 events/callbacks can be used to further manipulate the behaviour of accessories, even those from another mod. A simple understanding of the Forge Event system is required with these.
 
 **The event types are listed below, with descriptions:**
 + `BindAccessoriesEvent` (1.2.0 to 1.2.2) -> Allows you to bind vanilla or other mods' items to an `IAccessory`, making it equippable in the accessory slots
@@ -77,8 +75,8 @@ As of the v1.2.0 update, 8 events can be used to further manipulate the behaviou
 + `AccessoryCanEquipEvent` -> Allows you to decide if an accessory can be equipped
 + `AccessoryCanUnequipEvent` -> Allows you to decide if an accessory can be unequipped
 + `AccessoryEquipEvent` -> Add extra code here to run when an accessory is equipped
-+ `AccessoryTickEvent` **(Has `PRE` and `POST` phase)** ->  Called once per tick (1/20th of a second) per accessory that is equipped
++ `AccessoryTickEvent` **(Has `Pre` and `Post` phases)** ->  Called once per tick for each accessory that is equipped
 + `AccessoryUnequipEvent` -> Add extra code here to run when an accessory is unequipped
 + `AccessoryUseEvent` -> Called when the key-bind corresponding to an accessory is pressed
 
-You can see all of these events and JavaDocs above some of their classes [in this directory (Fabric 1.21.4 source)](https://github.com/Swackyy/Ohmega/tree/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/api/event)
+You can see all of these events and JavaDocs above some of their classes [in this directory (v1.5 mc1.21.11 source)](https://github.com/Swackyy/Ohmega/tree/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/api/event)
