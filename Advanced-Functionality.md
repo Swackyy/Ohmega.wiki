@@ -78,5 +78,3 @@ As of the v1.2.0 update, 8 events/callbacks can be used to further manipulate th
 + `AccessoryTickEvent` **(Has `Pre` and `Post` phases)** ->  Called once per tick for each accessory that is equipped
 + `AccessoryUnequipEvent` -> Add extra code here to run when an accessory is unequipped
 + `AccessoryUseEvent` -> Called when the key-bind corresponding to an accessory is pressed
-
-You can see all of these events and JavaDocs above some of their classes [in this directory (v1.5 mc1.21.11 source)](https://github.com/Swackyy/Ohmega/tree/704ec25ca4bf9ceac7bf3e06b6031365414cf5af/loader/fabric/src/main/java/com/swacky/ohmega/api/event)
