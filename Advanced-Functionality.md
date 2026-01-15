@@ -29,7 +29,7 @@ If you desire to immediately activate the accessory when it is equipped, you can
 
 ## Usages of the active state
 
-You can also change the behaviour of your accessory in any way needed depending on if it is active or not (of course if you couldn't, it'd be pointless), using the `AccessoryHelper.isActive` function
+You can also change the behaviour of your accessory in any way needed depending on if it is active or not, using the `AccessoryHelper.isActive` function
 
 One common use for this is to apply the enchantment glint onto the item when equipped:
 
