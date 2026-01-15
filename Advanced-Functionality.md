@@ -67,14 +67,15 @@ public void addDefaultAttributeModifiers(ModifierBuilder builder) {
 
 # Events
 
-As of the v1.2.0 update, 8 events/callbacks can be used to further manipulate the behaviour of accessories, even those from another mod. A simple understanding of the Forge Event system is required with these.
+As of the most recent versions, 9 eventscan be used to further manipulate the behaviour of accessories, even those from another mod. A simple understanding of the Forge Event system is required with these.
 
 **The event types are listed below, with descriptions:**
-+ `BindAccessoriesEvent` (1.2.0 to 1.2.2) -> Allows you to bind vanilla or other mods' items to an `IAccessory`, making it equippable in the accessory slots
 + `AccessoryAttributeModifiersEvent` -> Allows you to add or remove attribute modifiers, [covered here](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#attribute-modifiers), to/from accessories
 + `AccessoryCanEquipEvent` -> Allows you to decide if an accessory can be equipped
 + `AccessoryCanUnequipEvent` -> Allows you to decide if an accessory can be unequipped
 + `AccessoryEquipEvent` -> Add extra code here to run when an accessory is equipped
++ `AccessoryOverrideTypesEvent` -> Forcefully change the accessory types bound to an accessory
 + `AccessoryTickEvent` **(Has `Pre` and `Post` phases)** ->  Called once per tick for each accessory that is equipped
 + `AccessoryUnequipEvent` -> Add extra code here to run when an accessory is unequipped
 + `AccessoryUseEvent` -> Called when the key-bind corresponding to an accessory is pressed
++ `RegisterAccessoryTypesEvent` -> Register accessory types with an event
