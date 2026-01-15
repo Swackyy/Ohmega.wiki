@@ -1,5 +1,30 @@
-# Basic
+# Data-generation approach
+As of the most recent versions of the mod, Ohmega provides a tool to automatically generate accessory type data with simple methods. For this, we are going to assume you already have data-generation set-up for your target mod-loader.
 
+> [!NOTE]
+> This data-generation runs on the server data configuration
+
+We simply need to create a class extending the `AccessoryTypeProvider` class:
+```java
+// Add this provider to your data-generation
+public class ExampleAccessoryTypesProvider extends AccessoryTypeProvider {
+    // 'output' will be given to you by your mod-loader's data-generation API
+    public ExampleAccessoryTypesProvider(PackOutput output) {
+        super(output, ExampleMod.MODID);
+    }
+
+    // Simply override this method and add your types
+    @Override
+    public void addTypes() {
+        // Do not build the AccessoryType.Builder, Ohmega handles that for you
+        add(Identifier.fromNamespaceAndPath(ExampleMod.MODID, "example_type"), new AccessoryType.Builder()
+            .emptySlotPath("accessory_slot_example_type") // This will auto-resolve to your Mod-ID, however you can use an Identifier instead
+            .priority(0)); // Lower priority index means it will be chosen over accessories with other accessory types that have a higher priority index
+    }
+}
+```
+
+# Hand-written approach
 You can create custom accessory types with any Mod or Data Pack, simply by following this file structure:
 ```
 data/
@@ -18,7 +43,7 @@ Inside of the file, follow this Json structure (Ohmega 1.4.2+ example, see below
 
 With that, the API is now aware of your custom Accessory Type, and you can edit the server config to add a slot of this type
 
-# Advanced (all recognised data fields)
+# All recognised data fields
 
 ### Empty Slot Texture (`"emptySlotTexture"`)
 
