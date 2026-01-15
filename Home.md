@@ -14,7 +14,7 @@ Download Links:
 
 Other Links:
 - [Issues](https://github.com/Swackyy/Ohmega/issues)
-- [Development Discord](https://discord.gg/B9669WDmZk)
+- [Discord](https://discord.gg/B9669WDmZk)
 
 > [!NOTE]
 > I do try to reserve breaking changes for major versions, however to fix bugs, that may (infrequently) not be the case.
