@@ -1,19 +1,9 @@
 # Registering an accessory
 
 > [!NOTE]
-> This tutorial is for Forge, for other mod loaders, see their documentation.
+> This tutorial expects you to already have an understanding of how to register items with your target mod-loader
 
-For this, you will need a `DeferredRegister` for your items to be placed into and registered with.
-
-Create a new line for your item's registry object. A `ModItems` class would most likely look something like this:
-```java
-public class ModItems {
-    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, Ohmega.MODID); // <- switch for your mod ID
-
-    public static final RegistryObject<Item> EXAMPLE_ACCESSORY = ITEMS.register("example_accessory", ExampleAccessory::new); // <- We will make this class soon
-}
-```
-This is the way to register a normal item, however to make it an accessory, the class defined (ExampleAccessory) needs to be slightly different.
+Let us assume we already have an item registered by the name `angel_ring`. To make it an accessory, the item's class (AngelRing) needs to be slightly different.
 
 ## Your accessory's class
 
@@ -25,7 +15,7 @@ There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:nor
 ```
 .
 └── data/
-    └── ohmega/   --- This can be another Mod ID, just make sure it matches the one that implements your desired accessory types.
+    └── ohmega/   --- This can be another Mod ID, ensure it matches the one that implements the accessory types you want your items to have.
         └── tags/
             └── item/
                 ├── normal.json
@@ -35,7 +25,6 @@ There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:nor
 And in the Tag file of your choosing, add in your accessory items (an example used by Ohmega for the example Angel Ring item, making it of the "utility" type):
 ```json
 {
-  "replace": false,
   "values": [
     "ohmega:angel_ring"
   ]
@@ -44,4 +33,4 @@ And in the Tag file of your choosing, add in your accessory items (an example us
 
 ---
 
-After sending your item(s) through Forge's mod event bus, your items will appear in game, however they lack functionality at the moment. Continue to the next page to add this functionality to create your desired accessories.
+Running the game, your items will appear and Ohmega will recognise them as accessories, allowing them to be placed inside of accessory slots matching the type you specified. However, they still lack any functionality. Continue to [here](Basic-Functionality) to achieve this.
