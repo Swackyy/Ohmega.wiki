@@ -25,7 +25,4 @@ In contrast to the method detailed above, this approach does not automatically d
 
 You can find the official "tutorial" on using a curse maven [here](https://www.cursemaven.com)
 
-OR if you are using a Modrinth maven, see [here](https://support.modrinth.com/en/articles/8801191-modrinth-maven)
----
-
-Once you have added the mod as a dependency, you are now ready to use the API and create the accessories you envision. See [Creating your first accessory](Creating-Accessories)
+Or if you are using a Modrinth maven, see [here](https://support.modrinth.com/en/articles/8801191-modrinth-maven)
