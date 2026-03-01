@@ -1,5 +1,5 @@
 # Using the dedicated maven central repository (recommended)
-This is by far the easiest way, and will be the most convenient, too, as it downloads the sources JARs for you. However, not all versions of the mod are available here, as I am still busy porting. Either way, I recommend that you attempt this approach first
+This is by far the easiest way, and will be the most convenient, too, as it provides the sources JARs for you. However, not all versions of the mod are available here, as I am still busy porting. Either way, I recommend that you attempt this approach first
 
 In your dependencies block, add the following line corresponding to your target mod-loader, no extra `repositories` block needed!
 
