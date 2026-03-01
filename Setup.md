@@ -1,7 +1,7 @@
 # Using the dedicated maven central repository (recommended)
 This is by far the easiest way, and will be the most convenient, too, as it provides the sources JARs for you. It is recommended that you attempt this approach first
 
-In your dependencies block, add the following line corresponding to your target mod-loader, no extra `repositories` block needed!
+In your dependencies block, add the following line corresponding to your target mod-loader, no extra repository entry needed!
 
 ```groovy
 dependencies {
