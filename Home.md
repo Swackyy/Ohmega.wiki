@@ -2,7 +2,7 @@
 
 Welcome to the Ohmega wiki!
 
-This is a guide for how to utilise the API and use it to its fullest extent to create your own accessories with a broad range of functionality with ease.
+This is a guide for how to utilise the mod as a developer, and use it to its fullest extent to create your own accessories with a broad range of functionality with ease.
 
 I update this Wiki every once in a while, maintaining it through updates of the mod and its API.
 
