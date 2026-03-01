@@ -4,7 +4,7 @@
 - [Getting started](Getting-Started)
 
 # Using the API
-- [Setup](Getting-Started)
+- [Setup](Setup)
 - [Creating your first accessory](Creating-Accessories)
 - [Basic functionality](Basic-Functionality)
 - [Advanced functionality](Advanced-Functionality)
