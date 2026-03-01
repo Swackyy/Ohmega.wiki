@@ -14,7 +14,7 @@ dependencies {
     // NeoForge
     implementation "io.github.swackyy:ohmega-neoforge:<mod_version>-mc<minecraft_version>"
 
-    // Or if you are doing a multi-loader approach, the "common" version may be useful
+    // Or if you are doing a multi-loader approach, the "common" publication may be useful
     // Common
     implementation "io.github.swackyy:ohmega-common:<mod_version>-mc<minecraft_version>"
 }
