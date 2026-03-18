@@ -3,7 +3,7 @@
 > [!NOTE]
 > This tutorial expects you to already have an understanding of how to register items with your target mod-loader
 
-Let us assume we already have an item registered by the name `angel_ring`. To make it an accessory, the item's class (AngelRing) needs to be slightly different.
+Let us assume we already have an item registered with the identifier `ohmega:angel_ring`. To make it an accessory, the item's class (AngelRing) needs to be slightly different.
 
 ## Your accessory's class
 
