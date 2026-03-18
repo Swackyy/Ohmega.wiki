@@ -15,7 +15,7 @@ Simple, working accessories can be created through the use of overriding various
 + `canEquip(Player, ItemStack)` -> Called when equipping the accessory, if false, the accessory will not be equipped
 + `canUnequip(Player, ItemStack)` -> Called when unequipping the accessory, if false, the accessory will not be unequipped
 + `testCompatibility(IAccessory)` -> denotes if an accessory (this) is compatible with another (parameter), if false, the accessory will not be equipped
-+ `onUse(Player, ItemStack)` -> Called when a key-bind is pressed corresponding to the slot that the accessory is in, only works with `Utility` and `Special` type items
++ `onUse(Player, ItemStack)` -> Called when a key-bind is pressed corresponding to the slot that the accessory is in, only works with key-bound accessory type items
 + `autoSync(Player)` -> If true, the client will be synced with the server every tick
 + `addDefaultAttributeModifiers(ModifierBuilder)` -> More complicated, see [this section](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality#attribute-modifiers) for more information
 + `getEquipSound()` (1.19.4+) -> Serves as a replacement to the pre 1.19.3 vanilla `getEquipSound()`, plays a sound when equipped via right clicking it as a held item
