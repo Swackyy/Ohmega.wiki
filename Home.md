@@ -15,5 +15,5 @@ Other Links:
 - [Discord](https://discord.gg/B9669WDmZk)
 
 > [!NOTE]
-> I do try to reserve breaking changes for major versions, however to fix bugs, that may (infrequently) not be the case.
+> I do try to reserve breaking changes for major versions, however, to fix bugs that may (infrequently) not be the case.
 > For the most part, minor version changes do not cause any problems
