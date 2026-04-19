@@ -5,7 +5,7 @@ In your dependencies block, add the following line corresponding to your target 
 
 ```groovy
 dependencies {
-    // Fabric
+    // Fabric (pre 26.1, use 'implementation' for unobfuscated versions)
     modImplementation "io.github.swackyy:ohmega-fabric:<mod_version>-mc<minecraft_version>"
 
     // Forge
