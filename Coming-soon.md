@@ -1,6 +1,7 @@
 In the next major update (1.6.0):
 - Many commands will be added relating to accessories
 - Probably other stuff
+Just go see the beta branch for changes
 
 ---
 
