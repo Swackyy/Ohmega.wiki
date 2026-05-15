@@ -1,14 +1,9 @@
 # Using the dedicated maven central repository (recommended)
 This is by far the easiest way, and will be the most convenient, too, as it provides the sources JARs for you. It is recommended that you attempt this approach first
 
-In your dependencies block, add the following line corresponding to your target mod-loader, no extra repository entry needed!
+In your buildscript, add the following corresponding to your target mod-loader, no extra repository entry needed!
 
 ```groovy
-repositories {
-    // This entry is needed as this is where the artifacts are published
-    mavenCentral()
-}
-
 dependencies {
     // Fabric (pre 26.1, use 'implementation' for unobfuscated versions)
     modImplementation "io.github.swackyy:ohmega-fabric:<mod_version>-mc<minecraft_version>"
