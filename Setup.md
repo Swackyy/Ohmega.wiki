@@ -23,6 +23,6 @@ dependencies {
 # Using a Curse or Modrinth maven
 In contrast to the method detailed above, this approach does not automatically download sources JARs, and it may look messier, however all versions of the mod are available here. This is only recommended if you are targeting an older version of Minecraft
 
-You can find the official "tutorial" on using a curse maven [here](https://www.cursemaven.com)
+You can find the official "tutorial" on using [a curse maven here](https://www.cursemaven.com)
 
-Or if you are using a Modrinth maven, see [here](https://support.modrinth.com/en/articles/8801191-modrinth-maven)
+Or if you are using a Modrinth maven, [see here](https://support.modrinth.com/en/articles/8801191-modrinth-maven)
