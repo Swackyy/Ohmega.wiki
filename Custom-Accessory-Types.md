@@ -53,6 +53,14 @@ A JSON object of `AccessoryModifiers`
 
 >Default: `AccessoryModifiers#EMPTY`
 
+### Display Hover Text (`"displayHoverText"`)
+
+If true, will display the translation for the accessory type when hovering over a matching accessory slot and accessory tooltips displaying the type as this one will be shown, else, no text will be shown
+
+>Type: Boolean
+
+>Default: true
+
 ### Empty Slot Texture (`"emptySlotTexture"`)
 
 A string in the form of a resource location that will use the data-pack namespace (mod Id) but will default to your namespace if there is not one provided
@@ -112,6 +120,14 @@ The color of text that will be displayed when hovering over an empty slot of thi
 
 >Default: 16777215 (decimal, integer) 0xffffff (hex, string)
 
+### Fallback prevention (`"noFallback"`)
+
+Allows prevention of this slot type being fell-back from, and similarly fell-back to
+
+>Type: Boolean
+
+>Default: false
+
 ### Priority Index (`"priority"`)
 
 If an accessory has multiple accessory type tags, the one with the lowest priority index will win, and that one will be used.
@@ -123,11 +139,3 @@ E.g. If accessory type `"type1"` has priority index of 10 and `"type2"` has prio
 >Type: Positive Integer
 
 >Default: 0
-
-### Display Hover Text (`"displayHoverText"`)
-
-If true, will display the translation for the accessory type when hovering over a matching accessory slot and accessory tooltips displaying the type as this one will be shown, else, no text will be shown
-
->Type: Boolean
-
->Default: true
