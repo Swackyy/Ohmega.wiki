@@ -45,6 +45,14 @@ With that, the API is now aware of your custom Accessory Type, and you can edit 
 
 # All recognised data fields
 
+### Slot attribute modifiers (`"attributeModifiers"`)
+
+A JSON object of `AccessoryModifiers`
+
+>Type: `AccessoryModifiers` object
+
+>Default: `AccessoryModifiers#EMPTY`
+
 ### Empty Slot Texture (`"emptySlotTexture"`)
 
 A string in the form of a resource location that will use the data-pack namespace (mod Id) but will default to your namespace if there is not one provided
@@ -72,9 +80,7 @@ assets/
               └── accessory_slot_example.png
 ```
 
-Because of this change, Ohmega shifted the specification of this resource in the `accessory_types.json` file to be partially internally resolved. Now, only the end of the path is needed.
-
-Before Ohmega 1.4.2:
+Because of this change, Ohmega shifted the specification of this resource in the `accessory_types.json` file to be partially internally resolved. Now, only the end of the path is needed. Before Ohmega 1.4.2:
 ```json
 {
   "example": {
@@ -92,7 +98,7 @@ Ohmega 1.4.2+:
 }
 ```
 
-Although the file's location may need to change due to Minecraft code, the Json will stay the same in Ohmega 1.4.2+
+Although the file's location may need to change due to Minecraft code, the JSON will stay the same in Ohmega 1.4.2+
 
 >Type: String
 
