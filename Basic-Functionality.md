@@ -8,6 +8,6 @@ Simple, working accessories can be created through the use of overriding various
 
 ## `AccessoryHelper` utility class
 
-[Here is a link to the v1.5 mc1.21.11 `AccessoryHelper` source code](https://github.com/Swackyy/Ohmega/blob/89af1cc05f911a74c5dfda7795b5d8a0b111ac67/loader/common/src/main/java/com/swacky/ohmega/api/AccessoryHelper.java)
-
 This utility class can be used to achieve more complicated functionality in an easy way, and provides some default implementations to certain added properties. Built-in functionality such as an "active state" can be achieved using this, however it is instead [covered here](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality), as an advanced topic
+
+[Here is a link to the v1.5 mc1.21.11 `AccessoryHelper` source code](https://github.com/Swackyy/Ohmega/blob/89af1cc05f911a74c5dfda7795b5d8a0b111ac67/loader/common/src/main/java/com/swacky/ohmega/api/AccessoryHelper.java)
