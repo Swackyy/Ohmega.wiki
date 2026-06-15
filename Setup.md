@@ -4,9 +4,10 @@ This is by far the easiest way, and will be the most convenient, too, as it prov
 In your buildscript, add the following corresponding to your target mod-loader, no extra repository entry needed!
 
 ```groovy
+// Do not write the diamond brackets '<>', just replace it with your relevant value referenced inside
 dependencies {
-    // Fabric (pre 26.1, use 'implementation' for unobfuscated versions)
-    modImplementation "io.github.swackyy:ohmega-fabric:<mod_version>-mc<minecraft_version>"
+    // Fabric (26.1, use 'modImplementation' for obfuscated versions)
+    implementation "io.github.swackyy:ohmega-fabric:<mod_version>-mc<minecraft_version>"
 
     // Forge
     implementation "io.github.swackyy:ohmega-forge:<mod_version>-mc<minecraft_version>"
