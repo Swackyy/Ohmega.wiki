@@ -17,3 +17,5 @@ Making a screen able to show the accessory extension UI and implement any other 
 You must also implement `getAccessoryExtensionPosition()` and `getAccessoryExtensionToggleButtonPosition(OhmegaConfig.Client.Service.ButtonStyle)`, which will be the positions to place the extension and the extension toggle button for this screen. These will need a return type of `LazyPosition`, [which you can find documentation of here](https://github.com/Swackyy/Ohmega/wiki/General-Utilities#lazysavedvalues).
 
 From here, your screen and menu should both work, however there is an optional extra feature you can add to your screen. If your screen is designed to render an entity (usually the player), similar to the vanilla inventory screens, you can add a button to flip the entity across the y-axis by implementing `IEntityRenderingScreen` and filling in the method body for `getFlipEntityButtonPosition()`.
+
+Certain widgets should be added through the screen extension
