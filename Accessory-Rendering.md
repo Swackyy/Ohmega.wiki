@@ -95,7 +95,7 @@ public class CustomModel<T extends Entity> extends Model<LivingEntityRenderState
 
 From here we just have to reference that `createDefinition` method from somewhere in code. The way this is done depends on the mod-loader, however in the case of Forge, it does not have a built-in tool for this, so Ohmega provides one. You can use the following line of code in your client mod construction somewhere:
 ```java
-ModelLayerRegistry.register(CustomModel.LAYER_LOCATION, CustomModel::createDefinition);
+ModelLayerRegistry.register(CustomModel.LAYER_LOCATION, CustomModel::createBodyLayer);
 ```
 
 ### JSON definitions
