@@ -29,11 +29,13 @@ public class MyItemRenderer implements ILivingAccessoryRenderer {
 
 There is of course more advanced rendering which can be achieved however with most of it just being leveraging the vanilla rendering infrastructure, only the basics are shown here which are relevant to Ohmega.
 
-However, there are two caveats in the current custom model rendering:
-- One thing needs to be changed in Java model definitions
+## Custom models
+
+There are two caveats in the current custom model rendering:
+- One crucial thing needs to be changed in Java model definitions
 - Currently *only* Java model definitions are supported (JSON is planned)
 
-## Custom models
+### Code definitions
 
 To create a custom model, you must use the "Modded Entity" project type in BlockBench (this *can* be done manually but using BlockBench is usually the simplest and quickest way), and once you have completed your model, export it with `file>export>Export Java Entity`. The output class will look something like the following code block:
 ```java
@@ -95,5 +97,7 @@ From here we just have to reference that `createDefinition` method from somewher
 ```java
 ModelLayerRegistry.register(CustomModel.LAYER_LOCATION, CustomModel::createDefinition);
 ```
+
+### JSON definitions
 
 Once the JSON support is added, you will be able to use the "Java Block/Item" project type in BlockBench, which will require less changes to work. Once this is added, this Wiki will be updated to detail it.
