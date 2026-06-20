@@ -1,5 +1,3 @@
-# Registering an accessory
-
 > [!NOTE]
 > This tutorial expects you to already have an understanding of how to register items with your target mod-loader
 
