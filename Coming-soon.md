@@ -4,7 +4,7 @@ In the next major update (1.6.0):
 - Fully per-player dynamic accessory slots (x)
 - Switch to screen injection approach, adding the creative accessory inventory (/)
 - Allow any living entity to equip accessories (/)
-- Initial localisation support for a few languages sourced via the [Crowdin page](https://crowdin.com/project/ohmega)
+- Initial localisation support for a few languages sourced via the [Crowdin page](https://crowdin.com/project/ohmega) (/)
 - Many other QOL improvements
 
 Just go see [the beta branch](https://github.com/Swackyy/Ohmega/tree/dev1.6-mc26.1) for the complete list of changes
