@@ -11,4 +11,5 @@
 
 ## Experimental API stuff
 - [Accessory rendering](Accessory-Rendering)
+- [Accessory UIs](Accessory-UIs)
 - [Commands](404)
