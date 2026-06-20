@@ -10,7 +10,7 @@ To make some menu able to show the accessory extension UI and add the slots alon
 
 This interface requires you to implement `getAccessoryExtension()` and `setAccessoryExtension(AccessoryMenuExtension)`, simply make these a getter and setter respectively for an `AccessoryMenuExtension` field in your target class.
 
-You should call `AccessoryMenus.onConstruct(AbstractContainerMenu, Player)` at the end of your class's constructor, and you should call `onQuickMoveStack(AbstractContainerMenu, Player, int)` in your override of `quickMoveStack`. From here, the custom menu should add the correct slots and work with shift clicking, but the complimentary screen must also go under some changes as listed below.
+You should call `AccessoryMenus#onConstruct(AbstractContainerMenu, Player)` at the end of your class's constructor, and you should call `onQuickMoveStack(AbstractContainerMenu, Player, int)` in your override of `quickMoveStack`. From here, the custom menu should add the correct slots and work with shift clicking, but the complimentary screen must also go under some changes as listed below.
 
 ## Screens
 
