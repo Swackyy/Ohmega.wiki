@@ -4,7 +4,7 @@
 
 # Using the API
 - [Setup](Setup)
-- [Creating your first accessory](Creating-Accessories)
+- [Creating accessories](Creating-Accessories)
 - [Basic functionality](Basic-Functionality)
 - [Advanced functionality](Advanced-Functionality)
 - [Custom accessory types](Custom-Accessory-Types)
