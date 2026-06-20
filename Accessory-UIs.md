@@ -1,5 +1,3 @@
-# Accessory UIs
-
 You can make any UI display an instance of the accessory extension, such as for a custom inventory interface. This functionality is used by Ohmega itself to provide the extension for both the survival and creative inventory menus.
 
 Doing this is split into two parts: the menu and the screen, just like how vanilla handles its interfaces.
