@@ -1,5 +1,3 @@
-# Utility stuff
-
 Ohmega provides some extra utility that doesn't fit into any specific category. These are used internally of course, but for the purpose of making my life easier when coding the mod, and so they are publicly exposed as to make your life easier, too.
 
 ## `LazySavedValue`s
