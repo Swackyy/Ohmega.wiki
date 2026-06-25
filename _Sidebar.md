@@ -8,9 +8,9 @@
 - [Basic functionality](Basic-Functionality)
 - [Advanced functionality](Advanced-Functionality)
 - [Custom accessory types](Custom-Accessory-Types)
-- [General utilities](General-Utilities)
 
 ## Experimental API stuff
+- [General utilities](General-Utilities)
 - [Accessory rendering](Accessory-Rendering)
 - [Accessory UIs](Accessory-UIs)
 - [Accessory extensions](404)
