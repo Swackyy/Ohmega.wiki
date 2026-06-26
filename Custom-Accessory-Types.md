@@ -130,7 +130,7 @@ Allows prevention of this slot type being fell-back to
 
 ### Reference prevention (`"preventReference"`)
 
-Allows prevention of this slot type being explicitly referenced
+Allows prevention of this slot type being explicitly referenced in most ways in-game
 
 >Type: Boolean
 
