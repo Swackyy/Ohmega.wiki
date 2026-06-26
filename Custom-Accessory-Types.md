@@ -120,9 +120,17 @@ The color of text that will be displayed when hovering over an empty slot of thi
 
 >Default: 16777215 (decimal, integer) 0xffffff (hex, string)
 
-### Fallback prevention (`"noFallback"`)
+### Fallback prevention (`"preventFallback"`)
 
-Allows prevention of this slot type being fell-back from, and similarly fell-back to
+Allows prevention of this slot type being fell-back to
+
+>Type: Boolean
+
+>Default: false
+
+### Reference prevention (`"preventReference"`)
+
+Allows prevention of this slot type being explicitly referenced
 
 >Type: Boolean
 
