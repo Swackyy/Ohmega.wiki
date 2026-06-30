@@ -11,6 +11,7 @@
 
 ## Experimental API stuff
 - [General utilities](General-Utilities)
+- [Fetching data](Fetching-Data)
 - [Accessory rendering](Accessory-Rendering)
 - [Accessory UIs](Accessory-UIs)
 - [Accessory extensions](404)
