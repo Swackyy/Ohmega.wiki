@@ -1,6 +1,7 @@
 # Home
 - [About](Home)
 - [Coming soon](Coming-Soon)
+- [Questions](Questions)
 
 # Using the API
 - [Setup](Setup)
