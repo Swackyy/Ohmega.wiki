@@ -1,4 +1,4 @@
-To get the data on an entity, depending on the version you need to either use:
+To get the data on an entity, depending on the version, you need to use either:
 - `AccessoryHelper#getData(LivingEntity)`
 - `OhmegaDataAttachments#getData(LivingEntity)`
 
