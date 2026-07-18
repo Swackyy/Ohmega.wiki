@@ -43,4 +43,4 @@ Examples:
 versionRange="[1.6.0-beta,1.7.0-beta)
 ```
 
-You do not strictly need the `-beta` tails, however it is recommended as technically betas are lower versions than releases as noted in the [Semantic Versioning documentation](https://semver.org), meaning that without them, it may still be valid for a beta version above the major component that your mod provides support for.
+You do not strictly need the `-beta` tails, however it is recommended when your mod uses more stable API features. Technically, betas are "worth less" than releases as noted in the [Semantic Versioning documentation](https://semver.org), meaning that without them, it may still be valid for a beta version above the major component that your mod provides support for.
