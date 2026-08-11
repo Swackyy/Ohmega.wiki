@@ -4,7 +4,7 @@
 - [Questions](Questions)
 
 # Using the API
-- [Setup](Setup)
+- [Setup](API-Setup)
 - [Creating accessories](Creating-Accessories)
 - [Basic functionality](Basic-Functionality)
 - [Advanced functionality](Advanced-Functionality)
@@ -18,3 +18,6 @@
 - [Accessory UIs](Accessory-UIs)
 - [Accessory extensions](404)
 - [Commands](404)
+
+# Contributing
+- [Setup](Contributing-Setup)
