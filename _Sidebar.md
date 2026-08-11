@@ -19,6 +19,3 @@
 - [Accessory UIs](Accessory-UIs)
 - [Accessory extensions](404)
 - [Commands](404)
-
-# Contributing
-- [Setup](Contributing-Setup)
