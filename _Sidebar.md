@@ -4,7 +4,7 @@
 - [Questions](Questions)
 
 # Using the API
-- [Setup](API-Setup)
+- [Setup](Setup)
 - [Creating accessories](Creating-Accessories)
 - [Basic functionality](Basic-Functionality)
 - [Advanced functionality](Advanced-Functionality)
