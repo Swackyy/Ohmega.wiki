@@ -16,7 +16,7 @@ There is an exception to this rule in that a feature that explicitly will not fe
 
 # Compatibility
 
-There is also some compatibility provided with large mods that may benefit from it. This is not compatibility in the way that any items added by accessory item providing mods are turned into Ohmega recognised accessories.
+There is also some compatibility provided with large mods that may benefit from it. This is not compatibility in the way that any items added by accessory item providing mods are turned into Ohmega recognised accessories, but integration in other ways.
 
 Here is a list of what mods Ohmega provides built-in support for (subject to change):
 - JEI (Just Enough Items) - Prevents the JEI ingredient list from interfering/overlapping with Ohmega UI elements
