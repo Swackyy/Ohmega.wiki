@@ -84,4 +84,6 @@ From here you must handle the rest using code through some nice mod-loader utili
 
 You should first query if Ohmega is installed, using a string literal mod ID. Do not reference any parts of Ohmega (including its static mod ID field) until you have verified that is installed and is compatible with your mod! You can do this usually with some form of `ModLoader.getMod(String)` or `ModList.getMod(String)` and checking if the return value is `null` (or an empty optional, if applicable).
 
+### Verifying version compatibility
+
 From here you should now verify the version range when you are targeting Fabric (handled with metadata on Forge and NeoForge). You can do this by searching the mod container for the mod's metadata and reading its version, then using the handy `VersionPredicate` class to test compatibility.
