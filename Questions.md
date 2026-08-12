@@ -8,9 +8,15 @@ If you believe something may be missing, improperly documented or for some other
 
 The two currently major supported versions feature an updated and backported 1.5.x release build and 1.6.0-beta.x builds as betas, for which currently only Minecraft 26.x is supported. These beta versions are inherently unstable with virtually every class signature being very different from the release branch, and as such most mods that add compatibility for Ohmega require a release version, and crash when a beta version is present. You should only use the betas if you want to test upcoming features or use a mod which explicitly requires it
 
-# Focuses
-## Vanilla integration
+# Vanilla integration
 
 Ohmega has an extremely strong focus on fitting into the vanilla game naturally, and so it is built to feel vanilla and not add any features that the base game would probably never adapt.
 
 There is an exception to this rule in that a feature that explicitly will not feel completely vanilla=like may be added to aid in compatibility. One example of this is the accessory screen extension edit UI, where users can move the accessory extension and customise it much easier than riddling through config values and tediously changing them so UI elements added by Ohmega do not overlap or interfere with those of other mods.
+
+# Compatibility
+
+There is also some compatibility provided with large mods that may benefit from it. This is not compatibility in the way that any items added by accessory item providing mods are turned into Ohmega recognised accessories.
+
+Here is a list of what mods Ohmega provides built-in support for (subject to change):
+- JEI (Just Enough Items) - Prevents the JEI ingredient list from interfering/overlapping with Ohmega UI elements
