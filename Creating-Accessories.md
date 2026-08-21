@@ -1,15 +1,15 @@
 > [!NOTE]
 > This tutorial expects you to already have an understanding of how to register items with your target mod-loader
 
-Let us assume we already have an item registered with the identifier `ohmega:angel_ring`. To make it an accessory, the item's class (`AngelRing`) needs to be slightly different.
+Let us assume we already have an item registered with the identifier `ohmega:angel_ring`. To make it an accessory, the item's class needs to be slightly different from what you have
 
 ## Your accessory's class
 
 To make an accessory item class, simply create a normal class, extending from `Item` and fill in the constructor fields as you wish. After this, you will need to implement from the `IAccessory` interface.
 
-As of Ohmega 1.3.0, Accessory Types are now data driven, allowing DataPacks to create their own types or change the types of other accessories.
+As of Ohmega 1.3.0, Accessory Types are now data driven, allowing data-packs to create their own types or change the types of other accessories through simple `.json` files.
 
-There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:normal"` (the default), `"ohmega:utility"` and `"ohmega:special"`. You can assign one or multiple Accessory Types to any accessory using the vanilla tag system, so under a data folder, create this file structure (for mods):
+There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:normal"`, `"ohmega:utility"` and `"ohmega:special"`. You can assign one or multiple Accessory Types to any accessory using the vanilla tag system, so under a data folder, create this file structure (for mods):
 ```
 .
 └── data/
@@ -20,7 +20,7 @@ There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:nor
                 ├── utility.json
                 └── special.json
 ```
-And in the Tag file of your choosing, add in your accessory items (an example used by Ohmega for the example Angel Ring item, making it of the "utility" type):
+And in the item tag file of your choosing, add in your accessory items:
 ```json
 {
   "values": [
