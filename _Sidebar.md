@@ -24,10 +24,10 @@
     - [Basic functionality](Creating-Accessories---Basic-Functionality)
     - [Advanced functionality](Creating-Accessories---Advanced-Functionality)
 - [Custom accessory types](Custom-Accessory-Types)
+- [Key-binds](Key-Binds)
 
 ### Experimental API stuff
 - [General utilities](General-Utilities)
-- [Key-binds](Key-Binds)
 - [Fetching data](Fetching-Data)
 - [Accessory rendering](Accessory-Rendering)
 - [Accessory UIs](Accessory-UIs)
