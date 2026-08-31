@@ -5,8 +5,9 @@
 - [Contributing](Contributing)
 
 # For Players
-- [Commands](Commands]
-    - [Clear](Commands-Clear]
+
+- [Commands](Commands)
+    - [Clear](Commands-Clear)
     - [Item](Commands-Item)
         - [Get](Commands-Item-Get)
         - [Set](Commands-Item-Set)
