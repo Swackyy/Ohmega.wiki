@@ -17,8 +17,6 @@
     - [Help](Client-Commands-Help)
     - [Info](Client-Commands-Info)
 
-- [Test](Commands)
-
 # For developers
 - [Setup](Setup)
 - [Creating accessories](Creating-Accessories)
