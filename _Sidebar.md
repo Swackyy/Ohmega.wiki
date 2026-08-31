@@ -16,7 +16,6 @@
 - [Extensions](Client-Commands-Extensions)
 - [Help](Client-Commands-Help)
 - [Info](Client-Commands-Info)
-
 - [Test](Commands)
 
 # For developers
