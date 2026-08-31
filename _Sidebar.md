@@ -11,7 +11,6 @@
     - [Items](Server-Commands-‐-Items)
     - [Slots](Server-Commands-‐-Slots)
     - [Types](Server-Commands-‐-Types)
-
 - Client commands
     - [Extensions](Client-Commands---Extensions)
     - [Help](Client-Commands---Help)
