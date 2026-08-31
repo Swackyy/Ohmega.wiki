@@ -9,8 +9,8 @@
     - [Clear](Server-Commands-‐-Clear)
     - [Item](Server-Commands-‐-Item)
     - [Items](Server-Commands-‐-Items)
-    - [Slots](Server-Commands---Slots)
-    - [Types](Server-Commands---Types)
+    - [Slots](Server-Commands-‐-Slots)
+    - [Types](Server-Commands-‐-Types)
 
 - Client commands
     - [Extensions](Client-Commands---Extensions)
