@@ -1,6 +1,6 @@
 Ohmega provides some extra utility that doesn't fit into any specific category. These are used internally of course, but for the purpose of making my life easier when coding the mod, and so they are publicly exposed as to make your life easier, too.
 
-## `LazySavedValue`s
+## Lazy Saved Values
 
 This utility is usually used for config values internally, and you may do the same if you want. The purpose of this class is to allow for lazily getting and setting a value, and storing a cached instance of the value once it has been initialised. The base class for this is `AbstractLazySavedValue<T>`, but primitive implementations are also provided to avoid boxing, and the object/generic version: `LazySavedValue<T>`
 
