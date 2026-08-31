@@ -6,8 +6,8 @@ This command requires one of the following command subtypes to be specified:
 ### Get
 
 Accepts the following arguments:
-- `target` (required) -> any living entity, accepts only one
-- `index` (required) -> slot index to query
+- `target` (required) -> Any living entity, accepts only one
+- `index` (required) -> Slot index to query
 
 Examples:
 - `/ohmega item get @s 0`
@@ -16,10 +16,10 @@ Examples:
 ### Set
 
 Accepts the following arguments:
-- `targets` (required) -> any living entities, can accept multiple
-- `index` (required) -> slot index to set in
-- `item` (required) -> item to set as
-- `count` (optional) -> number of items in the set item stack
+- `targets` (required) -> Any living entities, can accept multiple
+- `index` (required) -> Slot index to set in
+- `item` (required) -> Item to set as
+- `count` (optional) -> Number of items in the set item stack
 
 Examples:
 - `/ohmega item set @s 0 ohmega:angel_ring`
@@ -28,7 +28,7 @@ Examples:
 ### Type
 
 Accepts the following arguments:
-`item` -> item to query
+`item` -> Item to query
 
 Examples:
 - `/ohmega item type ohmega:angel_ring`
