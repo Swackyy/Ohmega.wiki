@@ -5,12 +5,15 @@
 - [Contributing](Contributing)
 
 # For Players
-- [Commands](Commands)
+- [Server commands](Server-Commands)
     - [Clear](Commands-Clear)
     - [Item](Commands-Item)
     - [Items](Commands-Items)
     - [Slots](Commands-Clear)
     - [Types](Commands-Clear)
+- [Client commands](Client-Commands)
+
+- [Test](Commands)
 
 # For Developers
 ## Using the API
