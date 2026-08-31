@@ -5,17 +5,18 @@
 - [Contributing](Contributing)
 
 # For players
-### Server commands
-- [Clear](Server-Commands-Clear)
-- [Item](Server-Commands-Item)
-- [Items](Server-Commands-Items)
-- [Slots](Server-Commands-Clear)
-- [Types](Server-Commands-Clear)
+- Server commands
+    - [Clear](Server-Commands-Clear)
+    - [Item](Server-Commands-Item)
+    - [Items](Server-Commands-Items)
+    - [Slots](Server-Commands-Clear)
+    - [Types](Server-Commands-Clear)
 
-### Client commands
-- [Extensions](Client-Commands-Extensions)
-- [Help](Client-Commands-Help)
-- [Info](Client-Commands-Info)
+- Client commands
+    - [Extensions](Client-Commands-Extensions)
+    - [Help](Client-Commands-Help)
+    - [Info](Client-Commands-Info)
+
 - [Test](Commands)
 
 # For developers
@@ -26,10 +27,10 @@
 - [Custom accessory types](Custom-Accessory-Types)
 - [Key-binds](Key-Binds)
 
-### Experimental API stuff
-- [General utilities](General-Utilities)
-- [Fetching data](Fetching-Data)
-- [Accessory rendering](Accessory-Rendering)
-- [Accessory UIs](Accessory-UIs)
-- [Accessory extensions](404)
-- [Commands](404)
+- Experimental API stuff
+    - [General utilities](General-Utilities)
+    - [Fetching data](Fetching-Data)
+    - [Accessory rendering](Accessory-Rendering)
+    - [Accessory UIs](Accessory-UIs)
+    - [Accessory extensions](404)
+    - [Commands](404)
