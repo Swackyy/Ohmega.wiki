@@ -5,8 +5,11 @@
 - [Contributing](Contributing)
 
 # For Players
-- [Commands](Commands)
-    - [Clear](Commands-Clear)
+<details>
+    <summary>
+        <a href="../Commands">Commands</a>
+    </summary>
+    <a href="../Commands-Clear">Clear</a>
     - [Item](Commands-Clear)
         - [Get](Commands-Item-Get)
         - [Set](Commands-Item-Set)
@@ -26,6 +29,7 @@
     - [Types](Commands-Clear)
         - [List](Commands-Types-List)
         - [Query](Commands-Types-Query)
+</details>
 
 # For Developers
 ## Using the API
