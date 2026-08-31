@@ -4,21 +4,21 @@
 - [Questions](Questions)
 - [Contributing](Contributing)
 
-# For Players
-- [Server commands](Server-Commands)
+# For players
+### Server commands
     - [Clear](Server-Commands-Clear)
     - [Item](Server-Commands-Item)
     - [Items](Server-Commands-Items)
     - [Slots](Server-Commands-Clear)
     - [Types](Server-Commands-Clear)
-- [Client commands](Client-Commands)
+### Client commands
     - [Extensions](Client-Commands-Extensions)
     - [Help](Client-Commands-Help)
     - [Info](Client-Commands-Info)
 
 - [Test](Commands)
 
-# For Developers
+# For developers
 - [Setup](Setup)
 - [Creating accessories](Creating-Accessories)
     - [Basic functionality](Creating-Accessories---Basic-Functionality)
