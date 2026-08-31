@@ -25,7 +25,7 @@
     - [Advanced functionality](Creating-Accessories---Advanced-Functionality)
 - [Custom accessory types](Custom-Accessory-Types)
 
-## Experimental API stuff
+### Experimental API stuff
 - [General utilities](General-Utilities)
 - [Key-binds](Key-Binds)
 - [Fetching data](Fetching-Data)
