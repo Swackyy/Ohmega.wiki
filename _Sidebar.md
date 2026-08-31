@@ -4,6 +4,9 @@
 - [Questions](Questions)
 - [Contributing](Contributing)
 
+# For Players
+- [Commands](Commands)
+
 # For Developers
 ## Using the API
 - [Setup](Setup)
