@@ -6,12 +6,15 @@
 
 # For Players
 - [Server commands](Server-Commands)
-    - [Clear](Commands-Clear)
-    - [Item](Commands-Item)
-    - [Items](Commands-Items)
-    - [Slots](Commands-Clear)
-    - [Types](Commands-Clear)
+    - [Clear](Server-Commands-Clear)
+    - [Item](Server-Commands-Item)
+    - [Items](Server-Commands-Items)
+    - [Slots](Server-Commands-Clear)
+    - [Types](Server-Commands-Clear)
 - [Client commands](Client-Commands)
+    - [Extensions](Client-Commands-Extensions)
+    - [Help](Client-Commands-Help)
+    - [Info](Client-Commands-Info)
 
 - [Test](Commands)
 
