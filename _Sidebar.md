@@ -5,15 +5,14 @@
 - [Contributing](Contributing)
 
 # For Players
-
-## [Commands](Commands)
-- [Clear](Commands-Clear)
-    ### [Item](Commands-Item)
+- [Commands](Commands)
+    - [Clear](Commands-Clear)
+    - [Item](Commands-Item)
         - [Get](Commands-Item-Get)
         - [Set](Commands-Item-Set)
         - [Type](Commands-Item-Type)
     - [Items](Commands-Items)
-    ### [Slots](Commands-Clear)
+    - [Slots](Commands-Clear)
         - [Add](Commands-Slots-Add)
         - [Clear](Commands-Slots-Clear)
         - [Default](Commands-Slots-Default)
@@ -24,7 +23,7 @@
         - [Set](Commands-Slots-Set)
         - [Tracking](Commands-Slots-Tracking)
         - [Untrack](Commands-Slots-Untrack)
-    ### [Types](Commands-Clear)
+    - [Types](Commands-Clear)
         - [List](Commands-Types-List)
         - [Query](Commands-Types-Query)
 
