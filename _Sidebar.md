@@ -19,7 +19,6 @@
 - [Test](Commands)
 
 # For Developers
-## Using the API
 - [Setup](Setup)
 - [Creating accessories](Creating-Accessories)
     - [Basic functionality](Creating-Accessories---Basic-Functionality)
