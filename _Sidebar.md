@@ -5,25 +5,11 @@
 - [Contributing](Contributing)
 
 # For Players
-<details>
-    <summary>
-        <a href="../Commands">Commands</a>
-    </summary>
-    <a href="../Commands-Clear">
-        &nbsp;&nbsp;&nbsp;&nbsp;Clear
-    </a>
-    <details>
-        <summary>
-            <a href="../Commands-Item">
-                Item
-            </a>
-        </summary>
-        <a href="../Commands-Item-Get">
-            Get
-        </a>
-        <a href="../Commands-Item-Set">Set</a>
-        <a href="../Commands-Item-Type">Type</a>
-    </details>
+- [Commands](Commands]
+    - [Clear](Commands-Clear]
+    - [Item](Commands-Item)
+        - [Get](Commands-Item-Get)
+        - [Get](Commands-Item-Get)
     - [Items](Commands-Items)
     - [Slots](Commands-Clear)
         - [Add](Commands-Slots-Add)
@@ -39,7 +25,6 @@
     - [Types](Commands-Clear)
         - [List](Commands-Types-List)
         - [Query](Commands-Types-Query)
-</details>
 
 # For Developers
 ## Using the API
