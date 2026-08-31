@@ -1,0 +1,3 @@
+When still in the process of developing the API, some elements documented may be subject to large change. Because of this, these things are separated in the wiki and moved when they are considered stable.
+
+This does not necessarily mean that these features are unstable and shouldn't be used at all, but it is just to document them whilst also stating that they could change. There is no specific criteria for something being in here, except for me just feeling like it should be.
