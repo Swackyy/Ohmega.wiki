@@ -20,8 +20,8 @@
 # For developers
 - [Setup](Setup)
 - [Creating accessories](Creating-Accessories)
-    - [Basic functionality](Creating-Accessories---Basic-Functionality)
-    - [Advanced functionality](Creating-Accessories---Advanced-Functionality)
+    - [Basic functionality](Creating-Accessories-‐-Basic-Functionality)
+    - [Advanced functionality](Creating-Accessories-‐-Advanced-Functionality)
 - [Custom accessory types](Custom-Accessory-Types)
 - [Key-binds](Key-Binds)
 - [Experimental API stuff](Experimental)
