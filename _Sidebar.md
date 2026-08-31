@@ -10,10 +10,14 @@
         <a href="../Commands">Commands</a>
     </summary>
     <a href="../Commands-Clear">Clear</a>
-    - [Item](Commands-Clear)
-        - [Get](Commands-Item-Get)
-        - [Set](Commands-Item-Set)
-        - [Type](Commands-Item-Type)
+    <details>
+        <summary>
+            <a href="../Commands-Item">Item</a>
+        </summary>
+        <a href="../Commands-Item-Get">Get</a>
+        <a href="../Commands-Item-Set">Set</a>
+        <a href="../Commands-Item-Type">Type</a>
+    </details>
     - [Items](Commands-Items)
     - [Slots](Commands-Clear)
         - [Add](Commands-Slots-Add)
