@@ -22,8 +22,8 @@
 ## Using the API
 - [Setup](Setup)
 - [Creating accessories](Creating-Accessories)
-- [Basic functionality](Basic-Functionality)
-- [Advanced functionality](Advanced-Functionality)
+    - [Basic functionality](Creating-Accessories:-Basic-Functionality)
+    - [Advanced functionality](Creating-Accessories:-Advanced-Functionality)
 - [Custom accessory types](Custom-Accessory-Types)
 
 ## Experimental API stuff
