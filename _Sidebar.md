@@ -9,12 +9,18 @@
     <summary>
         <a href="../Commands">Commands</a>
     </summary>
-    <a href="../Commands-Clear">Clear</a>
+    <a href="../Commands-Clear">
+        &nbsp;&nbsp;&nbsp;&nbsp;Clear
+    </a>
     <details>
         <summary>
-            <a href="../Commands-Item">Item</a>
+            <a href="../Commands-Item">
+                Item
+            </a>
         </summary>
-        <a href="../Commands-Item-Get">Get</a>
+        <a href="../Commands-Item-Get">
+            Get
+        </a>
         <a href="../Commands-Item-Set">Set</a>
         <a href="../Commands-Item-Type">Type</a>
     </details>
