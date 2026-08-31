@@ -4,7 +4,8 @@
 - [Questions](Questions)
 - [Contributing](Contributing)
 
-# Using the API
+# For Developers
+## Using the API
 - [Setup](Setup)
 - [Creating accessories](Creating-Accessories)
 - [Basic functionality](Basic-Functionality)
