@@ -9,7 +9,8 @@
     - [Clear](Commands-Clear]
     - [Item](Commands-Item)
         - [Get](Commands-Item-Get)
-        - [Get](Commands-Item-Get)
+        - [Set](Commands-Item-Set)
+        - [Type](Commands-Item-Type)
     - [Items](Commands-Items)
     - [Slots](Commands-Clear)
         - [Add](Commands-Slots-Add)
