@@ -4,10 +4,10 @@ There are two ways to include Ohmega with your mod build for developer testing a
 ## Using the dedicated maven central repository (recommended)
 This is by far the easiest way, and will be the most convenient, too, as it provides the sources JARs for you. It is recommended that you attempt this approach first.
 
-In your buildscript, add the following corresponding to your target mod-loader, no extra repository entry needed (if on Forge or NeoForge)!
+In your buildscript, add the following corresponding to your target mod-loader, no extra repository entry needed (if on Forge or NeoForge):
 
 ```groovy
-// Do not write the diamond brackets '<>', just replace it with your relevant value referenced inside
+// Do not write the diamond brackets '<>', just replace it with the relevant value referenced inside
 dependencies {
     // Fabric (26.1, use 'modImplementation' for obfuscated versions)
     implementation "io.github.swackyy:ohmega-fabric:<mod_version>-mc<minecraft_version>"
