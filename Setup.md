@@ -1,4 +1,6 @@
 # Project inclusion
+(Some of this is to be changed for version 1.6, if you are using a recent beta please contact me on discord and I will show you the correct way. Or of course just browse the maven repository)
+
 There are two ways to include Ohmega with your mod build for developer testing and API usage, which are outlined below.
 
 ## Using the dedicated maven central repository (recommended)
