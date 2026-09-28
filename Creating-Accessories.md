@@ -20,7 +20,8 @@ There are 3 built-in Accessory Types under the Ohmega Mod ID, being `"ohmega:nor
                 ├── utility.json
                 └── special.json
 ```
-And in the item tag file of your choosing, add in your accessory items:
+
+And in the item tag file of your choosing, add in your accessory items to assign them their accessory types:
 ```json
 {
   "values": [
@@ -28,6 +29,9 @@ And in the item tag file of your choosing, add in your accessory items:
   ]
 }
 ```
+
+> [!WARNING]
+> Lacking a tag for the accessory type will result in your item being assigned the dummy `"ohmega:none"` fallback accessory type. This essentially makes your accessory un-equippable through normal means until you assign it a type.
 
 ---
 
