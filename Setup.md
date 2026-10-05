@@ -34,7 +34,7 @@ You can find the official "tutorial" on using [a curse maven here](https://www.c
 ---
 # A note on dependency listing
 
-You should define Ohmega as a dependency within your mod's metadata, which is different depending on your target mod-loader and so I won't detail that here, however one thing you should note is that when specifying its version predicate, I do not recommend that you use a wildcard or leave the upper end open. Instead, you should (generally) allow a lower bound including the current major version or lowest beta and an upper bound excluding the next major version.
+You should define Ohmega as a dependency within your mod's metadata, which is different depending on your target mod-loader (detailed below), however one thing you should note is that when specifying its version predicate, I do not recommend that you use a wildcard or leave the upper end open. Instead, you should (generally) allow a lower bound including the current major version or lowest beta and an upper bound excluding the next major version.
 
 Examples:
 ```
