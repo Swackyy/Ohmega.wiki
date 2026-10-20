@@ -21,3 +21,7 @@ There is also some compatibility provided with large mods that may benefit from 
 Here is a list of what mods Ohmega provides built-in support for (subject to change):
 - `Figura` - Adds some extra stuff to the `lua` scripting capabilities, including a few events, and other general API exposure utilities
 - `JEI`, `REI`, `RRV` - Prevents the accessory extension from overlapping with the ingredient display panel
+
+# When is ? version coming out
+
+I have absolutely no idea. I am, by all means, not a reliable source of information
