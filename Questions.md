@@ -24,4 +24,6 @@ Here is a list of what mods Ohmega provides built-in support for (subject to cha
 
 # When is ? version coming out
 
-I have absolutely no idea. I am, by all means, not a reliable source of information
+I have absolutely no idea.
+
+I am, by all means, not a reliable source of information
