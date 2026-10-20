@@ -16,3 +16,18 @@ Unlike Fabric, these loaders do not support custom entrypoint specification. Ins
 
 > [!NOTE]
 > The Forge and NeoForge versions do not contain the unsafe variants of the entrypoints due to the nature of how Ohmega handles compat for them
+
+## Example
+Just because why not, I have included an example entrypoint snippet below:
+
+```java
+@OhmegaEntrypoint(LogicalSide.COMMON)
+public class ExampleMain {
+    @Override
+    public void invoke(@NonNull Function<String, Boolean> modLoaded) {
+        if (modLoaded.apply("example") {
+            System.out.println("Hello, world!);
+        }
+    }
+}
+```
