@@ -10,9 +10,9 @@ The two currently major supported versions feature an updated and backported 1.5
 
 # Vanilla integration
 
-Ohmega has an extremely strong focus on fitting into the vanilla game naturally, and so it is built to feel vanilla and not add any features that the base game would probably never adapt.
+Ohmega has an extremely strong focus on fitting into the vanilla game naturally, and so it is built to feel vanilla and not add any features that the base game would probably never adopt.
 
-There is an exception to this rule in that a feature that explicitly will not feel completely vanilla=like may be added to aid in compatibility. One example of this is the accessory screen extension edit UI, where users can move the accessory extension and customise it much easier than riddling through config values and tediously changing them so UI elements added by Ohmega do not overlap or interfere with those of other mods.
+There is an exception to this rule in that a feature that explicitly will not feel completely vanilla=like may be added to aid in compatibility. One example of this is the accessory screen extension edit UI, where users can move the accessory extension and customise it much easier than riddling through config values and tediously changing them so UI elements added by Ohmega do not overlap or interfere with those of other mods
 
 # Compatibility
 
