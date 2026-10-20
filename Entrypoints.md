@@ -8,7 +8,11 @@ For Fabric, you can simply use its built-in entrypoint management system inside 
 - `ohmega-common`
 - `ohmega-server`
 
-Each entrypoint listed above technically also has a second variant, where the names have been appended with `-unsafe`, you should not be using these -- they are for internal Ohmega use only for compat integration
+> [!NOTE]
+> Each entrypoint listed above technically also has a second variant, where the names have been appended with `-unsafe`, you should not be using these -- they are for internal Ohmega use only for compat integration
 
 ## Forge and NeoForge
 Unlike Fabric, these loaders do not support custom entrypoint specification. Instead, you must use the Java SPI, [documentation if you are not familiar with it](https://docs.oracle.com/javase/tutorial/sound/SPI-intro.html). The service provider name is equivalent to the `IOhmegaEntrypoint` class name, being `com.swacky.ohmega.api.IOhmegaEntrypoint`. This allows you to specify entrypoint classes in a way similar to Fabric, however the entrypoint class itself needs an additional modification as to specify the logical side that your entrypoint targets. To specify it, you must simply annotate your entrypoint class with `@OhmegaEntrypoint`, and inside specify the `LogicalSide` to target.
+
+> [!NOTE]
+> The Forge and NeoForge versions do not contain the unsafe variants of the entrypoints due to the nature of how Ohmega handles compat for them
