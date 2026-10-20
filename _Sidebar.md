@@ -24,6 +24,7 @@
 - [Custom accessory types](Custom-Accessory-Types)
 - [Key-binds](Key-Binds)
 - [Experimental API stuff](Experimental)
+    - [Entrypoints](Entrypoints)
     - [General utilities](General-Utilities)
     - [Fetching data](Fetching-Data)
     - [Accessory rendering](Accessory-Rendering)
