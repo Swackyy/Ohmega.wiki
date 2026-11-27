@@ -18,9 +18,12 @@ There is an exception to this rule in that a feature that explicitly will not fe
 
 There is also some compatibility provided with large mods that may benefit from it. This is not compatibility in the way that any items added by accessory item providing mods are turned into Ohmega recognised accessories, but integration in other ways.
 
-Here is a list of what mods Ohmega provides built-in support for (subject to change):
-- `Figura` - Adds some extra stuff to the `lua` scripting capabilities, including a few events, and other general API exposure utilities
-- `JEI`, `REI`, `RRV` - Prevents the accessory extension from overlapping with the ingredient display panel
+Here is a table of what mods Ohmega provides built-in support for and what the support entails (subject to change):
+| Supported mod name(s) | Integration features or changes                                                                                             |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Figura                | Adds some extra stuff to the `lua` scripting capabilities, including a few events, and other general API exposure utilities |
+| JEI, REI, RRV         | Prevents the accessory extension from overlapping with the ingredient display panel                                         |
+| Trinkets              | Fixes a compatibility issue when using the two mods in tandem                                                               | 
 
 # When is ? version coming out
 
