@@ -6,7 +6,7 @@ If you believe something may be missing, improperly documented or for some other
 
 # Version differences
 
-The two currently major supported versions feature an updated and backported 1.5.x release build and 1.6.0-beta.x builds as betas, for which currently only Minecraft 26.x is supported. These beta versions are inherently unstable with virtually every class signature being very different from the release branch, and as such most mods that add compatibility for Ohmega require a release version, and crash when a beta version is present. You should only use the betas if you want to test upcoming features or use a mod which explicitly requires it
+The two currently major supported versions feature an updated and backported 1.5.x release build and 1.6.0-beta.x builds as betas, for which currently only Minecraft 26.x is supported. These beta versions are inherently unstable (initially) with virtually every class signature being very different from the release branch, and as such most mods that add compatibility for Ohmega require a release version, and crash when a beta version is present. You should only use the betas if you want to test upcoming features or use a mod which explicitly requires it
 
 # Vanilla integration
 
