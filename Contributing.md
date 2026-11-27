@@ -16,8 +16,8 @@ Now you can make changes to these files and commit the changes to git. After you
 
 > [!WARNING]
 > I do not accept PRs which have been assisted by AI to a substantial degree. This includes: 
-> - Using AI agents to write or contribute to large parts of your changes to the codebase
-> - Using generative AI to create assets, documentation, or summarise your changes
+> - Using AI agents to write or contribute to large parts of your changes to the codebase, especially without you understanding what it changed
+> - Using generative AI to create assets, write documentation, or summarise your changes
 >
 > I do accept:
 > - Using AI purely as a *backup* assistance tool. If you are struggling with a change you are making, I will not condemn you for using AI to help you (not write, help). However, in any such case, please ask me for assistance instead on my Discord server as a first and probably second resort -- I wrote the entire codebase so I *should* know what I'm doing
