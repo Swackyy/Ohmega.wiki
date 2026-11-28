@@ -3,6 +3,6 @@ Most of what you need can be achieved through the use of the `api` package in th
 # Accessory Functionality
 Simple, working accessories can be created through the use of overriding various methods from the `IAccessory` interface. The documentation pertaining to each method can be found in the provided sources JARs in the form of Javadocs above the method signatures
 
-## `AccessoryHelper` utility class
+## Some other stuff
 
-Ohmega also provides a broad utility class that can be used to achieve more complicated functionality in an easy way, and provides some default implementations to certain added properties. Built-in functionality such as an "active state" can be achieved using this, however, [it is instead covered here](https://github.com/Swackyy/Ohmega/wiki/Advanced-Functionality) as an advanced topic
+As of v1.6, the many utility methods held in the `AccessoryHelper` class have all been moved to more suitable locations, however a few are still in a generic utility class. These utilities are client-specific and are key-bind tooltip helpers, found in `OhmegaClientUtil`
