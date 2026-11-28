@@ -27,7 +27,7 @@
     - [Accessory extensions](404)
     - [Accessory rendering](Accessory-Rendering)
     - [Accessory UIs](Accessory-UIs)
-    - [Commands](404)
+    - [Commands](Commands)
     - [Entrypoints](Entrypoints)
     - [Fetching data](Fetching-Data)
     - [General utilities](General-Utilities)
