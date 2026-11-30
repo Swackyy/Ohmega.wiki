@@ -6,7 +6,7 @@
 
 # For players
 - Server commands
-    - [Clear](Server-Commands-‐-Clear)
+    - [Clear](Server-Commands/Clear)
     - [Item](Server-Commands-‐-Item)
     - [Items](Server-Commands-‐-Items)
     - [Slots](Server-Commands-‐-Slots)
