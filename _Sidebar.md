@@ -5,7 +5,7 @@
 - [Contributing](Contributing)
 
 # For players
-- [Commands](Commands)
+- [Commands](Players:-Commands)
 - Server commands
     - [Clear](Server-Commands-‐-Clear)
     - [Item](Server-Commands-‐-Item)
