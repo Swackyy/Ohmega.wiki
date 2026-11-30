@@ -5,7 +5,7 @@
 - [Contributing](Contributing)
 
 # For players
-- [Commands](Players:-Commands)
+- [Commands](Commands)
 - Server commands
     - [Clear](Server-Commands-‐-Clear)
     - [Item](Server-Commands-‐-Item)
@@ -28,7 +28,7 @@
     - [Accessory extensions](404)
     - [Accessory rendering](Accessory-Rendering)
     - [Accessory UIs](Accessory-UIs)
-    - [Commands](404)
+    - [Command nodes](Command-Nodes)
     - [Entrypoints](Entrypoints)
     - [Fetching data](Fetching-Data)
     - [General utilities](General-Utilities)
